@@ -92,7 +92,7 @@ def main():
         layout="centered",
     )
 
-    st.title("💬 Urdu–English Bilingual Assistant")
+    st.title("💬 Urdu-English Bilingual Assistant")
     st.caption(
         "Qwen2.5-0.5B adapted with a grafted Urdu tokenizer, continual pre-training on "
         "Urdu+English, and supervised fine-tuning. Ask in Urdu or English."

@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """
-src/build_eval_prompts.py — Assemble the curated bilingual evaluation set.
+src/build_eval_prompts.py: Assemble the curated bilingual evaluation set.
 
 The brief requires "a curated set of 50+ bilingual prompts (covering QA,
 summarization, and translation)". This builds that set:

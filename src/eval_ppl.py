@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """
-src/eval_ppl.py — Perplexity / bits-per-character on held-out Urdu and English text.
+src/eval_ppl.py: Perplexity / bits-per-character on held-out Urdu and English text.
 
 Why two metrics
 ---------------

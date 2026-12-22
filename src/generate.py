@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """
-src/generate.py — Generate model responses for the bilingual eval prompts.
+src/generate.py: Generate model responses for the bilingual eval prompts.
 
 Loads a model (any checkpoint: base, CPT, or SFT), runs greedy decoding with a
 repetition penalty over data/eval/eval_prompts.json, and writes the responses next

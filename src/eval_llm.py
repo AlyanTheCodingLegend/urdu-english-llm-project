@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """
-src/eval_llm.py — LLM-as-a-Judge scoring of generated responses.
+src/eval_llm.py: LLM-as-a-Judge scoring of generated responses.
 
 Scores each response on correctness / fluency / instruction_following (1-5)
 plus an overall score, then aggregates by task and language.

@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """
-src/sft.py — Supervised Fine-Tuning with ChatML and response-only loss masking.
+src/sft.py: Supervised Fine-Tuning with ChatML and response-only loss masking.
 
 Design notes
 ------------

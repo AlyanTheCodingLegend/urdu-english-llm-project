@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """
-src/build_sft_data.py — Curate the bilingual Urdu/English SFT dataset.
+src/build_sft_data.py: Curate the bilingual Urdu/English SFT dataset.
 
 Sources
 -------

@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """
-src/cpt.py — Continual Pre-Training of Qwen2.5-0.5B on the mixed Urdu/English corpus.
+src/cpt.py: Continual Pre-Training of Qwen2.5-0.5B on the mixed Urdu/English corpus.
 
 Design notes (the non-obvious decisions)
 ----------------------------------------

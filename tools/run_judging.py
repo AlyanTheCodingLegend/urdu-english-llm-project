@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """
-tools/run_judging.py — Stage & run the LLM-as-a-judge comparison.
+tools/run_judging.py: Stage & run the LLM-as-a-judge comparison.
 
 Scores the responses produced by src/generate.py (notebook 03) with the
 Qwen4-Coding-P2 OpenAI-compatible endpoint, for both arms of experiment (b):

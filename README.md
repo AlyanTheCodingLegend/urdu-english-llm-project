@@ -1,6 +1,6 @@
-# Urdu–English Bilingual LLM — CS 417 Semester Project
+# Urdu-English Bilingual LLM (CS 417 Semester Project)
 
-Adapts **`Qwen/Qwen2.5-0.5B`** into a bilingual **Urdu–English instruction-following
+Adapts **`Qwen/Qwen2.5-0.5B`** into a bilingual **Urdu-English instruction-following
 assistant** via **Continual Pre-Training (CPT)** on a grafted Urdu tokenizer, then
 **Supervised Fine-Tuning (SFT)** on a balanced bilingual instruction set, followed by the
 required ablations and publication of the model to Hugging Face.
@@ -107,11 +107,11 @@ listed in `.gitignore`; each can be rebuilt from `src/`.
   `--urdu-ratio`, with no re-tokenization.
 - **English replay buffer** (wikitext-103) limits forgetting; 20-50% English keeps the
   English PPL rise to about 12% even at a 50% Urdu mix.
-- **fp16, not bf16** — T4 is Turing (sm_75), no bf16. A single GPU is pinned to avoid an
+- **fp16, not bf16**: T4 is Turing (sm_75), no bf16. A single GPU is pinned to avoid an
   `nn.DataParallel` fallback that was ~2.6x slower.
-- **Report PPL and bits-per-character** — PPL is tokenizer-dependent (base 151k vs grafted
+- **Report PPL and bits-per-character**: PPL is tokenizer-dependent (base 151k vs grafted
   161k vocab); BPC is the fair cross-model metric.
-- **Response-only loss masking in SFT** — labels are `-100` on prompt tokens so the model
+- **Response-only loss masking in SFT**: labels are `-100` on prompt tokens so the model
   learns to produce the answer, not memorize the instruction.
 - **Grafted embedding rows are trainable** (`tie_word_embeddings=True`) so the new vocabulary
   can actually be learned.
