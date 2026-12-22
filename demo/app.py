@@ -43,11 +43,13 @@ def load_model(model_id: str):
     dtype = torch.float16 if torch.cuda.is_available() else torch.float32
     tokenizer = AutoTokenizer.from_pretrained(model_id)
     # device_map="auto" lets accelerate place the model on GPU when present, else CPU.
-    model = AutoModelForCausalLM.from_pretrained(
-        model_id,
-        dtype=dtype,
-        device_map="auto",
-    )
+    try:
+        model = AutoModelForCausalLM.from_pretrained(
+            model_id, dtype=dtype, device_map="auto")
+    except TypeError:
+        # older transformers names this argument torch_dtype instead of dtype
+        model = AutoModelForCausalLM.from_pretrained(
+            model_id, torch_dtype=dtype, device_map="auto")
     model.eval()
     return model, tokenizer
 
