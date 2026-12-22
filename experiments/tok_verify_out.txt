@@ -1,0 +1,6 @@
+graft=  5000 vocab= 156643 english identical=True len base=2740 grafted=2740 roundtrip=True
+          mixed roundtrip=True tokens=21
+graft= 10000 vocab= 161643 english identical=True len base=2740 grafted=2740 roundtrip=True
+          mixed roundtrip=True tokens=20
+graft= 40601 vocab= 192244 english identical=True len base=2740 grafted=2740 roundtrip=True
+          mixed roundtrip=True tokens=20

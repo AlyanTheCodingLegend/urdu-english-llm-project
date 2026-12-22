@@ -1,0 +1,28 @@
+# Heavy, regenerable build artifacts. These stay on disk for local runs but are
+# not committed; each can be rebuilt from the scripts in src/ (see README).
+
+# memmap token streams -> rebuild with src/preprocess.py
+data/tokens/
+
+# large Urdu corpora (the tokenizer.json and code are kept)
+Assignment1_UrduBPE/*.txt
+
+# built SFT set -> rebuild with src/build_sft_data.py
+data/sft/*.jsonl
+
+# PPL eval text -> regenerated in notebook 02
+data/eval/english_test.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.ipynb_checkpoints/
+
+# Logs and scratch
+*.log
+logs/
+
+# Background tool runtime artifact (recreated by a live process; not project content)
+.github/modernize/

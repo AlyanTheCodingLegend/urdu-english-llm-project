@@ -1,0 +1,20 @@
+{
+  "base_vocab": 151643,
+  "grafted_vocab": 161643,
+  "base_merges": 151387,
+  "grafted_merges": 161387,
+  "requested": 10000,
+  "scanned": 12126,
+  "added": 10000,
+  "dup": 783,
+  "missing_component": 685,
+  "not_urdu": 658,
+  "first_id": 151665,
+  "last_id": 161664,
+  "latin_identical": true,
+  "roundtrip_lossless": true,
+  "urdu_tok_per_char_base": 0.6527,
+  "urdu_tok_per_char_grafted": 0.3288,
+  "compression_ratio": 1.985,
+  "no_space_in_tokens": true
+}

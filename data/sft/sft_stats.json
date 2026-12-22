@@ -1,0 +1,25 @@
+{
+  "urdu_repo": "large-traversaal/urdu-instruct",
+  "english_repo": "tatsu-lab/alpaca",
+  "train": 58800,
+  "val": 1200,
+  "train_lang": {
+    "urdu": 29404,
+    "english": 29396
+  },
+  "val_lang": {
+    "english": 604,
+    "urdu": 596
+  },
+  "urdu_categories": {
+    "translation": 5859,
+    "classification": 2721,
+    "reasoning": 5595,
+    "generation": 3496,
+    "sentiment": 2437,
+    "ethics": 5139,
+    "qa": 4753
+  },
+  "avg_user_chars": 77.6,
+  "avg_asst_chars": 180.2
+}

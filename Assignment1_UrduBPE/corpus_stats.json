@@ -1,0 +1,60 @@
+{
+  "raw_docs": 838241,
+  "raw_bytes_total": 1049239630,
+  "after_normalize_bytes": 1045450178,
+  "after_lang_filter_bytes": 1026456847,
+  "removed": {
+    "capped_docs": 438786,
+    "capped_bytes": 412580179,
+    "boilerplate_lines_bytes": 39229011,
+    "duplicate_docs": 235,
+    "duplicate_docs_bytes": 314857,
+    "short_docs": 88182,
+    "short_docs_bytes": 9841078
+  },
+  "final": {
+    "docs": 311038,
+    "mb": 564.491722,
+    "words": 67545483,
+    "unique_words": 1411358
+  },
+  "splits": {
+    "train": {
+      "docs": 304833,
+      "bytes": 552557928,
+      "words": 66117623
+    },
+    "val": {
+      "docs": 3037,
+      "bytes": 6366042,
+      "words": 763643
+    },
+    "test": {
+      "docs": 3168,
+      "bytes": 5567752,
+      "words": 664217
+    }
+  },
+  "per_source": {
+    "cc100": {
+      "raw_mb": 300.003943,
+      "clean_mb": 286.044411,
+      "docs": 101132
+    },
+    "urdu_wikisource": {
+      "raw_mb": 44.658717,
+      "clean_mb": 44.258347,
+      "docs": 10896
+    },
+    "voa_urdu": {
+      "raw_mb": 19.944028,
+      "clean_mb": 19.675461,
+      "docs": 5369
+    },
+    "urdu_wikipedia": {
+      "raw_mb": 684.632942,
+      "clean_mb": 214.513503,
+      "docs": 193641
+    }
+  }
+}

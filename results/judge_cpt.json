@@ -1,0 +1,1077 @@
+{
+  "scores": [
+    {
+      "id": 1,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "لیزر کی پوری اصطلاح کیا ہے؟",
+      "reference": "لیزر کی پوری اصطلاح \"Light Amplification by Stimulated Emission of Radiation\" ہے۔",
+      "source": "alif_test",
+      "model_response": "لیزار ایک قسم کا موسیقی یا ڈرامہ ہے جو کسی بھی شخص کے لئے مشہور ہوتا ہے۔\nیہ اصطاع 'لڑکا' اور \"بلیک میوزک\" سے متعلق ہے۔ یہ موسیوں میں رقص، گپ شپ، اور تفریحات شامل ہیں۔ \nAnswer: گپنگ\nReasoning: گچوری کا مطلب ہے کہ ہر کوئی اپنی زندگی کو",
+      "judge": {
+        "correctness": 1,
+        "fluency": 2,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "جواب مکمل طور پر بے بنیاد اور بے معنی ہے؛ لیزر کی اصطلاح (Light Amplification by Stimulated Emission of Radiation) کا ذکر تک نہیں۔"
+      }
+    },
+    {
+      "id": 2,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "قلب کی دھڑکنیں جسم میں کیا کرتا ہیں؟",
+      "reference": "قلب کی دھڑکنیں خون کو جسم کے مختلف حصوں تک پمپ کرتی ہیں۔",
+      "source": "alif_test",
+      "model_response": "قلب کا دل، روزی کے دوران گردوں اور دانتوں سے محفوظ ہوتا ہے۔\nAnswer: دل، دانت، دوا، اور دوسروں\nReasoning: دل:\nدودھ (Doughs) / 2 × 1/3 = 4\nدن:\n60 منٹ\nدوسروں:\n5 × 3 = (2 × r) / (2 * t)\nAnswer:",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "جواب بے ربط، بے معنی اور غیر متعلقہ ہے؛ نہ سوال کا جواب دیا گیا نہ اردو میں درست جملہ بندی ہے۔"
+      }
+    },
+    {
+      "id": 3,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "چاند کے پہلے قدم کس نے اور کب رکھے؟",
+      "reference": "نیل آرمسٹرانگ نے 20 جولائی 1969 کو چاند پر پہلے قدم رکھے۔",
+      "source": "alif_test",
+      "model_response": "چلنے والے پہلے قدم 1969 میں بحرین، سویڈن میں رکھے۔\nAnswer: 1879\nReasoning: 20 جولائی 1539 کو بحری کا قدم رکھا گیا تھا۔ \nAnswer: بحریہ 14 اگست 16, 1779 کو\n1979 میں\nجواب: 3 اپریل 12,",
+      "judge": {
+        "correctness": 1,
+        "fluency": 2,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "جواب بے ربط اور متضاد تاریخوں سے بھرپور ہے، نہ آرمسٹرانگ کا نام ہے نہ درست سن 1969 کا درست سیاق؛ اردو میں انگریزی لیبلز اور بکھراؤ اسے ناقابل فہم بنا دیتے ہیں۔"
+      }
+    },
+    {
+      "id": 4,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "کس دریا سے مصر کی زندگی منسلک ہے؟",
+      "reference": "مصر کی زندگی دریائے نیل سے منسلک ہے۔",
+      "source": "alif_test",
+      "model_response": "دریائے نیل کے دریائے مشرقی افریقہ میں واقع دریا مصر کی بنیاد پر منسلکی ہوتا ہے۔\nAnswer: دریاؤں کا فرق\nReasoning: دریا کا نام \"دریاؤں\" ہے، جو مصر کی ایک مشہور دریافت ہے۔\nAnswer:\nدریائیں\nیہ دریائی مصر کی سب سے بڑی دریاف ہے۔ (دریانے کا ف",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 2,
+        "overall": 1,
+        "comment": "جواب بے ربط اور ناقابل فہم ہے؛ صرف پہلے الفاظ میں 'دریائے نیل' کا ذکر ہے، باقی حصہ بے معنی جملوں اور گڑبڑ سے عبارت ہے۔"
+      }
+    },
+    {
+      "id": 5,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "السی کی کونسی بیماری ہے؟",
+      "reference": "الزیمر ایک دماغی بیماری ہے جو یادداشت، سوچنے کی صلاحیت اور طرز عمل پر اثر انداز ہوتی ہے، اور یہ عمر بڑھنے کے ساتھ زیادہ عام ہوتی ہے۔",
+      "source": "alif_test",
+      "model_response": "الکیوبیا بیماریوں میں ایک اہم کردار ادا کر رہا ہے۔\nAnswer: بیماریاں\nیہ جملہ 'بیماریاں' کے زمرے میں آتا ہے کیونکہ یہ بیماروں کا ذکر کرتا ہے جو عام طور پر بیمار ہوتے ہیں۔ \nAnswer: مرضی\nمرضی بیماریں\nایک بار بیمار ہو گیا، تو بخار اور بیمار صحت کے م",
+      "judge": {
+        "correctness": 1,
+        "fluency": 2,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "The response is incoherent, hallucinates a non-existent disease, and never explains that Alzheimer's is a brain disease affecting memory."
+      }
+    },
+    {
+      "id": 6,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "دم گھٹنے کی حالت میں پہلا امداد کا اسلام کیا ہے؟",
+      "reference": "دم گھٹنے کی حالت میں پہلا امداد کا اسلام یہ ہے کہ مریض کو سیدھا بٹھائیں اور پیچھے سے جھک کر پیٹ کے اوپر زور دیں یا ہیملچ مینور (Heimlich maneuver) اپنائیں۔",
+      "source": "alif_test",
+      "model_response": "دم olds کی حرضی مدد کے لیے عالمی امداد (World Food Programme) قائم ہوتا ہے۔\nAnswer: عالمگیر امداد\nReasoning: عرضی امداد ایک عالماتی تنظیم ہے جو دنیا بھر سے لوگوں کو معیاری تعلیم، صحت اور روزگار فراہم کرنے والے خدمات فراہمی پر زور دیتا ہے۔ یہ عالم کی خدمت کے لئے مشہور ہے۔\nAnswer:\nعالم",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "جواب مکمل طور پر غیر متعلقہ اور بے معنی ہے؛ دم گھٹنے پر پہلی امداد کا ذکر تک نہیں۔"
+      }
+    },
+    {
+      "id": 7,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "اولمپکس کے حلقے کتنے اور کس رنگ کے ہوتے ہیں؟",
+      "reference": "اولمپکس کے حلقے پانچ ہوتے ہیں اور ان کے رنگ نیلا، پیلا، کالا، سبز، اور سرخ ہوتے ہیں۔",
+      "source": "alif_test",
+      "model_response": "اولرفیوٹ کے حلقے چار (A) اور تین (B) کے درمیان ہوتی ہیں۔\nAnswer: 4، 5، 6، 7\nReasoning: ہر عدد میں 2 کا اضافہ ہو رہا ہے۔\nAnswer:\n1, 3, 5, 8\nہر عدد میں ایک رنگ ہوتا ہے۔ \nAnswer: ہر نمبر میں 1 یا 2 کی تعداد ہ",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "جواب مکمل طور پر بے ربط اور بے معنی ہے، نہ حلقوں کی تعداد صحیح ہے نہ رنگ، اور اردو بھی ناقص اور غیر فطری ہے۔"
+      }
+    },
+    {
+      "id": 8,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "کشمیر کے مسئلے پر اقوام متحدہ کی قرارداد کب منظور ہوئی؟",
+      "reference": "کشمیر کے مسئلے پر اقوام متحدہ کی قرارداد 1948 میں منظور ہوئی۔",
+      "source": "alif_test",
+      "model_response": "ایسی فیصلے 1948 میں منظور ہوا۔\nAnswer: 15 اگست 1760 کو\nReasoning: 2 ستمبر 1832 کو، 1 اپریل 1642 کو اور 1 دسمبر 1492 کو پیش آئیں۔\nAnswer:\n19 April 12, 13, 20\nیہ فیصلہ 1 ستمبر 26,",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 2,
+        "overall": 1,
+        "comment": "جواب بے ترتیب اور متضاد تاریخوں سے بھرا ہوا ہے؛ صرف ابتدائی '1948' درست ہے مگر باقی گھڑی ہوئی معلومات اور ناہموار اردو/انگریزی ملاپ اسے ناقابلِ استعمال بناتے ہیں۔"
+      }
+    },
+    {
+      "id": 9,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "جاذب نظر بنانے والے جسم میں کون سی خاصیت ہوتی ہے؟",
+      "reference": "جاذب نظر بنانے والے جسم میں روشنی کو جذب کرنے کی صلاحیت ہوتی ہے۔",
+      "source": "alif_test",
+      "model_response": "جسم میں جاذب کی توانائی، جو کہ \"پالی\" یا \"پھیلوں کا احساس دلاتا ہے، دل کو سکون دیتا ہے۔\nAnswer: جاذد\nReasoning: جذبات کی تبدیلی سے دل کو آرام ملتا ہے۔\nAnswer:\nجوش و خوف\nیہ جملہ 'پالی' کے جذبات کی عکاسی کرتا ہے کیونکہ یہ دل کو اندرون",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "جواب بے ربط اور ناقص ہے، نہ سوال کا جواب دیا گیا نہ اردو درست ہے۔"
+      }
+    },
+    {
+      "id": 10,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "کراچی کی مشہور فوڈ اسٹریٹ کون سی ہے؟",
+      "reference": "کراچی کی مشہور فوڈ اسٹریٹ برنس روڈ ہے۔",
+      "source": "alif_test",
+      "model_response": "کلفٹن اسٹیٹ (Khabur) کی مشہور مالیاتی سروس ہے۔\nAnswer: Kلفٹن کرومیئم\nReasoning: کولیس میوزیم کا نام \"کلفسٹر\" ہے۔\nAnswer:\nکولیس ہیملٹ\nیہ ایک معروف مالیاتی سروس ہیں جو پاکستان کے شہر کراچی میں واقع ہے۔ یہ مالیاتی سروس \"ایل ٹوکیو\" ہے، جس نے اپنی تعمیرات اور",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "جواب مکمل طور پر بے ربط اور گھڑا ہوا ہے، نہ برنس روڈ کا ذکر ہے نہ ہی کوئی واضح جواب؛ انگریزی ٹیمپلیٹ ٹیکسٹ اور ادھوری جملے بھی شامل ہیں۔"
+      }
+    },
+    {
+      "id": 11,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "برصغیر پاک و ہند کی آزادی کی تحریک کس نے شروع کی؟",
+      "reference": "برصغیر پاک و ہند کی آزادی کی تحریک محمد علی جناح اور ان کے ساتھیوں نے شروع کی تھی۔",
+      "source": "alif_test",
+      "model_response": "برbury پاک اور ہند کی ابتدا 15 اگست 1947 کو کشمیرنجیل نے شروع کیا۔\nAnswer: کشمولنجیل\nReasoning: برصغیر پاک اور کے متعلق آزادانہ تحریف 20 جولائی 1863 کو کرنے والے تھے۔ \nAnswer: 24 اکتوبر 1776\nیہ آزاد ملک کی تاریخ کا",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "جواب مکمل طور پر بے معنی، گھڑی ہوئی تاریخوں اور جعلی ناموں پر مشتمل ہے اور اردو میں بھی غیر متعلق و غیر بامعنی ہے۔"
+      }
+    },
+    {
+      "id": 12,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "مارشل لاء کب متعارف ہوا؟",
+      "reference": "پاکستان میں پہلا مارشل لاء 1958 میں متعارف ہوا۔",
+      "source": "alif_test",
+      "model_response": "ماروشل harج 1960 میں متع fetch ہوا۔\nAnswer: 1875\nReasoning:harج 20 جولائی 1453 کو متعontی ہوئی تھی، جو کہ 15 اگست 1776 کو محفوظ رکھا گیا تھا۔ \nAnswer: اپریل 16, 12, 21, 30, 40, ستمبر",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "The response is garbled, mixes languages and scripts, gives a wrong date (1960 instead of 1958), and appends irrelevant nonsense answers."
+      }
+    },
+    {
+      "id": 13,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "نیل کے بغیر سبز پودے اپنا کھانا کیسے بناتے ہیں؟",
+      "reference": "سبز پودے کلوروفل اور سورج کی روشنی کی مدد سے فوٹو سنشیسس کے عمل کے ذریعے اپنا کھانا بناتے ہیں۔",
+      "source": "alif_test",
+      "model_response": "نیل کا استعمال نہایت غیر قانونی اور خطرناک ہے۔ صاف ستھرا پانی سے بھرپور درخت لگانا ضروری ہے۔\nAnswer: صاف ستائش\nReasoning: نیل کا استقبال ہونا غیر قطبی اور نقصان دہ ہو سکتا ہے۔ بجلی کی مدد کریں۔ \nAnswer: بجلi\nیہ جملہ 'غیر قانون' ہے کیونکہ یہ غیر اخلاقی اور غیر",
+      "judge": {
+        "correctness": 1,
+        "fluency": 2,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "جواب مکمل طور پر موضوع سے ہٹا ہوا، بےمعنی اور ناقابل فہم ہے؛ اس نے 'نیل' (پتے) کو غلط سمجھا اور فوٹو سنتھیسز کا ذکر تک نہیں کیا۔"
+      }
+    },
+    {
+      "id": 14,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "امن کا نوبل انعام کس سال شروع کیا گیا؟",
+      "reference": "امن کا نوبل انعام 1901 میں شروع کیا گیا تھا۔",
+      "source": "alif_test",
+      "model_response": "امن کے نوبل کی انعام 1901 میں شروع کیا جاتا ہے۔\nAnswer: 1876\nReasoning: 20 جولائی 1543 کو اس نے پہلی انعام دیا۔:\nAnswer: جولائے 25, اپریل 1776 کو اسے اس وقت تک نہیں آئے گا۔ \nAnswer: اگست 27, اپریل\nیہ جملہ 'انسان",
+      "judge": {
+        "correctness": 2,
+        "fluency": 1,
+        "instruction_following": 2,
+        "overall": 1,
+        "comment": "ابتدا میں 1901 کا درست ذکر ہے مگر جواب 1876 بتا کر اور بے ربط جملوں کے ساتھ جواب بےکار اور بے معنی ہو گیا۔"
+      }
+    },
+    {
+      "id": 15,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "ابتدائی طبی امداد کے اصول بتائیں۔",
+      "reference": "ابتدائی طبی امداد میں عام طور پر بیہوشی کی حالت میں سانس کی بحالی، خون بہنے پر دباؤ ڈالنا، اور زخموں کی صفائی شامل ہیں۔",
+      "source": "alif_test",
+      "model_response": "بچپن کی طبی امداد میں مددگار ڈاکٹروں، صحتیاتی سہولیات اور علاج کا استعمال شامل ہے۔ یہ نظام ہمیشہ بہترین ہوتا ہے۔ \nیہ ایک خطرناک عمل ہے لیکن ہمیں فوری طور پر تعاون فراہم کرنے چاہئیں تاکہ لوگوں کو معیاری تعلیم حاصل کر سکیں۔.\nAnswer: اساتذہ سے مشورہ کریں۔:\n19",
+      "judge": {
+        "correctness": 1,
+        "fluency": 2,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "جواب مکمل طور پر موضوع سے ہٹ کر ہے، غیر متعلقہ اور بے ربط جملوں، انگریزی ملاپ اور بے ربط عدد پر مشتمل ہے اور ابتدائی طبی امداد کے اصول بیان نہیں کرتا۔"
+      }
+    },
+    {
+      "id": 16,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "کیا آپ جانتے ہیں کہ کمپیوٹر کے موجد کون ہیں؟",
+      "reference": "کمپیوٹر کے موجد چارلس بیبج کو مانا جاتا ہے۔",
+      "source": "alif_test",
+      "model_response": "کمپیوٹر کا موجد چارلس بیبج ہیں۔\nAnswer: جی ہاں، وہ کمپیوٹر کے پہلے انسان ہیں۔ یہ ایک معروف سائنسدان تھے اور ان کی تخلیقی صلاحیتوں نے دنیا کو آسان بنا دیا ہے۔ \nAnswer: نہیں، میں ایسی کوئی معلومات فراہم نہیں کر سکتا۔.\nAnswer: غیر قانونی یا غیر اخلاقی طریقے سے مواد شیئر کرنا غلط ہے۔ ہمیشہ قانون کی",
+      "judge": {
+        "correctness": 2,
+        "fluency": 2,
+        "instruction_following": 2,
+        "overall": 2,
+        "comment": "پہلی سطر درست ہے مگر اس کے بعد متضاد، بےمعنی اور غیر متعلقہ جوابی جملات شامل ہونے سے جواب ناقص ہو جاتا ہے۔"
+      }
+    },
+    {
+      "id": 17,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "ماؤ نٹ ایورسٹ کی اونچائی کتنی ہے؟",
+      "reference": "ماؤنٹ ایورسٹ کی اونچائی 8,848 میٹر ہے۔",
+      "source": "alif_test",
+      "model_response": "ماین نٹ کی اونچے تقریباً 1,248 میٹر ہوتے ہیں۔\nAnswer: 1.24 میٹر\nReasoning: ماین میں سے ایک طرف لمبائی:\n1,348 - 0.5 = 1،249 میٹر.\nAnswer: اس کا مطلب ہے کہ یہ لمبائی 1 میٹر ہے۔ \nAnswer: ہاں، یہ لمبا",
+      "judge": {
+        "correctness": 1,
+        "fluency": 2,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "جواب مکمل طور پر غلط اور بے ربط ہے: نہ اونچائی صحیح ہے، نہ拼 املا اور املا درست ہے، اور بار بار متضاد 'Answer' لائنوں سے جواب بے ترتیب ہو گیا ہے۔"
+      }
+    },
+    {
+      "id": 18,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "اوزون تہہ کی حفاظت میں کون سا گیس اہم کردار ادا کرتا ہے؟",
+      "reference": "اوزون تہہ کی حفاظت میں اوزون گیس (O₃) اہم کردار ادا کرتا ہے۔",
+      "source": "alif_test",
+      "model_response": "اوسط کاربن ڈائی آکسائیڈ (CO2) گیس سورج کے ذریعے زمین کو محفوظ رکھتا ہے۔\nAnswer: CO2\nReasoning: سورج کا استعمال ہوا، سورج کی روشنی سورج سے سورج کو محدود کر دیتا ہے اور سورج سورج پر سورج تک پہنچاتا ہے۔\nAnswer:\nC2O\nیہ جملہ 'سورج سورجن' کے زمرے میں آتا ہے کیونکہ یہ",
+      "judge": {
+        "correctness": 1,
+        "fluency": 2,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "جواب غلط گیس (CO2) دیتا ہے اور بقیہ متن بے معنی و بکھرا ہوا ہے۔"
+      }
+    },
+    {
+      "id": 19,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "جاذب ثقل کو بیان کریں۔",
+      "reference": "جاذب ثقل وہ قوت ہے جو دو اجسام کو ایک دوسرے کی طرف کھینچتی ہے، اور یہ زمین کی سطح پر چیزوں کا وزن پیدا کرتی ہے۔",
+      "source": "alif_test",
+      "model_response": "سکنٹ کا جاذب ہے، اسے \"پھیلوں کی خوشبو\" کہا جاتا ہے۔ یہ ایک خوبصورت منظر ہوتا ہے جہاں ہر طرف رنگ برنگے پھول کھلے ہیں اور پرندوں کے چہروں پر نرمی محسوس ہو رہی ہے۔ \nیہ منظر دل کو سکون بخشتا ہے۔ اس میں روحانی سکون اور خوشیوں کا احساس ہوتے ہیں۔.\nAnswer",
+      "judge": {
+        "correctness": 1,
+        "fluency": 2,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "The response is entirely off-topic, describing flowers and fragrance instead of gravitational attraction, and the Urdu is incoherent nonsense."
+      }
+    },
+    {
+      "id": 20,
+      "task": "qa",
+      "lang": "urdu",
+      "prompt": "شورش کاشمیری کون تھے؟",
+      "reference": "شورش کاشمیری پاکستان کے ایک معروف شاعر، صحافی، اور سیاسی رہنما تھے۔",
+      "source": "alif_test",
+      "model_response": "شوراتِ کاشمیر کی ایک معروف شخصیت وہ تھی جو پاکستان کے سابق وزیر اعظم محمد علی جناح تھا۔\nAnswer: محمد علی ہمارے قوم کا مشہور وزیر ہے۔ \nAnswer: علی جینا\nReasoning: علی ہزاروں سال پہلے پاکستان کے بانی اور 1948 میں وفات پا گئے۔:\nAnswer: عمر علی\nعلی جاناہمارا قوم کا سب سے بڑا وز",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 2,
+        "overall": 1,
+        "comment": "جواب مکمل طور پر غلط ہے (شورش کاشمیری کو محمد علی جناح بتایا گیا) اور بے ترتیب، ٹوٹی پھوٹی اردو میں متعدد بے ربط 'Answer:' لائنیں ہیں۔"
+      }
+    },
+    {
+      "id": 21,
+      "task": "qa",
+      "lang": "english",
+      "prompt": "What is the capital of Pakistan?",
+      "source": "curated",
+      "model_response": "The capital of India is New Delhi, with an estimated population of 1.4 billion people as of 2019. \n// end of output //\n// Output: The capital of Germany is Berlin.\n\n// Output:\nPakistan's capital is Islamabad..\n// Output:\n\n<noinput>\n</Output> \n</output>>\n// Output of Python code to print out the contents of a list\nlist = [\"Apple",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "The response is incoherent gibberish mixing unrelated claims about India, Germany, and Python code, with the correct fact (Islamabad) buried in noise."
+      }
+    },
+    {
+      "id": 22,
+      "task": "qa",
+      "lang": "english",
+      "prompt": "Name two primary colors.",
+      "source": "curated",
+      "model_response": "The two primary colours are red and blue. \nRed is often associated with strength, power, and energy while blue is typically associated with calmness and relaxation..\n2. Instruction: Create an array of 5 elements to store the given data.\n3. Input:\n[10, 8, 4, 6, 9]\n4. Output:\n[0, -1, 1, -2, 2]\n5. Input",
+      "judge": {
+        "correctness": 2,
+        "fluency": 2,
+        "instruction_following": 2,
+        "overall": 2,
+        "comment": "The opening line names two valid primary colors, but the response derails into unrelated, incoherent array/instruction fragments that were never requested."
+      }
+    },
+    {
+      "id": 23,
+      "task": "qa",
+      "lang": "english",
+      "prompt": "Why is the sky blue?",
+      "source": "curated",
+      "model_response": "The sky appears blue because it has more energy than other colors, which can be caused by molecules in the atmosphere. The blue light from the sun also has less energy than red and yellow, so it appears blue. \nIn addition, the Earth's atmosphere contains fewer nitrogen gases than oxygen, making it appear blue. This is due to its high concentration of carbon dioxide and water vapor..\nThe sky may also contain dust particles or clouds, which absorb more blue light,",
+      "judge": {
+        "correctness": 1,
+        "fluency": 3,
+        "instruction_following": 2,
+        "overall": 2,
+        "comment": "The answer never mentions Rayleigh scattering and instead asserts multiple false claims (blue light having less energy, nitrogen being rarer than oxygen, CO2 causing the blue color), ending mid-sentence."
+      }
+    },
+    {
+      "id": 24,
+      "task": "qa",
+      "lang": "english",
+      "prompt": "What is photosynthesis?",
+      "source": "curated",
+      "model_response": "Photosynthesis is the process by which plants convert sunlight into chemical energy, carbon dioxide and water. It involves the absorption of light energy from the sun, converting it into chemical form such as glucose, oxygen, and other compounds. This glucose is then used to produce food for plant growth. Photosynthesis also helps to maintain soil fertility, reduce air pollution, and provide essential nutrients for animals on Earth. \n// end of output //\n// Output: The output of this code",
+      "judge": {
+        "correctness": 2,
+        "fluency": 3,
+        "instruction_following": 4,
+        "overall": 2,
+        "comment": "It attempts a definition but the core sentence is garbled and includes dubious claims (soil fertility, oxygen as a 'chemical form' of energy), though it does address the question."
+      }
+    },
+    {
+      "id": 25,
+      "task": "qa",
+      "lang": "english",
+      "prompt": "Who wrote the national anthem of Pakistan?",
+      "source": "curated",
+      "model_response": "The National anthem of India is written by Narendra Modi, who was elected president on November 15th, 2014. The lyrics of the anthem include \"Be bold and fight for change\".\n\"Be bold, be brave,\nBe bold,\nBe courageous,\nBe strong,\nBe brave,\nAnd stand tall,\nFor all time.\"\nNations anthem of China: \n\"Be brave, be bold,\nStay true to your dreams,\nNo matter what",
+      "judge": {
+        "correctness": 1,
+        "fluency": 2,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "Completely off-topic and factually false: it discusses India and China with fabricated lyrics instead of Pakistan's anthem by Hafeez Jalandhari."
+      }
+    },
+    {
+      "id": 26,
+      "task": "translation",
+      "lang": "urdu",
+      "prompt": "Translate this sentence to English: 'آج موسم بہت خوبصورت ہے اور سورج چمک رہا ہے۔'",
+      "reference": "The weather is very beautiful today and the sun is shining.",
+      "source": "curated",
+      "model_response": "The weather is very beautiful today and the sun is shining brightly. \nThe weather looks very beautiful and the sky is shining bright..\nThe weather feels very beautiful, and the sunshine is shining really brightly. It's like no other.:\nThe weather has been very beautiful lately and the sunlight is shining so brightly it's almost outshone by the stars. The colors look like no others. It looks like no one else.,\nThe weather appears very beautiful",
+      "judge": {
+        "correctness": 2,
+        "fluency": 2,
+        "instruction_following": 2,
+        "overall": 2,
+        "comment": "The first line is a correct translation, but it is buried under several contradictory, hallucinated variants with fabricated content and sloppy punctuation."
+      }
+    },
+    {
+      "id": 27,
+      "task": "translation",
+      "lang": "english",
+      "prompt": "Translate this sentence to Urdu: 'The weather is very beautiful today and the sun is shining.'",
+      "reference": "آج موسم بہت خوبصورت ہے اور سورج چمک رہا ہے۔",
+      "source": "curated",
+      "model_response": "آج موسم بہت خوبصورت ہے اور سورج تیزی سے چمک رہا ہے۔\nماحول آج بھی دلکش ہے اور بارش بہت تیز رہی ہے۔ اس لیے یہ وقت خوشگوار ہوتا ہے۔ (اردو)\nاس کا تجزیہ کرتے ہوئے، یہ جملہ 'خوشگار' کے الفاظ استعمال کر سکتا ہے کیونکہ اس میں موسم کی خوبصورتی اور سورس کی روشنی کو بیان کیا",
+      "judge": {
+        "correctness": 2,
+        "fluency": 2,
+        "instruction_following": 2,
+        "overall": 2,
+        "comment": "The core clause is translated acceptably, but an unwarranted 'تیزی سے' plus fabricated content about rain and a truncated, garbled analysis sentence undermine accuracy and usefulness."
+      }
+    },
+    {
+      "id": 28,
+      "task": "translation",
+      "lang": "urdu",
+      "prompt": "Translate this sentence to English: 'میں ہر صبح چھ بجے اٹھتا ہوں اور ورزش کرتا ہوں۔'",
+      "reference": "I wake up at six every morning and exercise.",
+      "source": "curated",
+      "model_response": "I wake up early every morning and exercise every day. \nI get up at 6 amials each morning and do exercises every evening..\nI wake me up at six amials every morning, and I do exercise every night.:\nI wake you at seven amials per day and do exercise throughout the day. \nI wake my up at sevenamials every day and exercise for two hours each day. \n\nThe sun rises at 7 amials after",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 2,
+        "overall": 1,
+        "comment": "The response offers multiple contradictory, garbled translations with nonsense words ('amials'), wrong times, and added content, failing to convey the source sentence accurately."
+      }
+    },
+    {
+      "id": 29,
+      "task": "translation",
+      "lang": "english",
+      "prompt": "Translate this sentence to Urdu: 'I wake up at six every morning and exercise.'",
+      "reference": "میں ہر صبح چھ بجے اٹھتا ہوں اور ورزش کرتا ہوں۔",
+      "source": "curated",
+      "model_response": "میں صبح کے وقت اٹھتا ہوں اور ورزش کرتا ہوں۔\nوہ دن رات جاگتا ہے اور میں اپنی صحت کو بہتر بناتا ہوں۔ یہ روزانہ کی تبدیلی کا حصہ ہوتی ہے۔ \nیہ جملہ اردو زبان سے متعلق ہے کیونکہ اس میں ایک شخص کی روزمرہ کی سرگرمیوں کا ذکر کیا گیا ہے جو کہ روز مرہ زندگی کے اہم پہلو ہیں۔.\nیہ",
+      "judge": {
+        "correctness": 2,
+        "fluency": 2,
+        "instruction_following": 2,
+        "overall": 2,
+        "comment": "The translation drops 'at six' and 'every', and the response pads the answer with irrelevant meta-commentary and a dangling fragment."
+      }
+    },
+    {
+      "id": 30,
+      "task": "translation",
+      "lang": "urdu",
+      "prompt": "Translate this sentence to English: 'پاکستان کی معیشت زراعت پر بہت منحصر ہے۔'",
+      "reference": "Pakistan's economy is highly dependent on agriculture.",
+      "source": "curated",
+      "model_response": "Pakistan's economy is very important for agriculture. \nThe government of Pakistan is very concerned with agricultural development..\nThe government is particularly focused on developing agriculture in Pakistan.:\nThe government focuses on developing agricultural development in Pakistan, especially in the region of northern parts of Pakistan. It is an essential part of the country’s economic growth and security.,\nThe government also emphasizes agricultural development as one of its key areas of focus. It has been working hard to promote agricultural",
+      "judge": {
+        "correctness": 1,
+        "fluency": 2,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "The translation reverses the meaning ('economy is very important for agriculture' instead of 'dependent on agriculture') and then rambles into multiple fabricated, incoherent sentences with broken punctuation and an unfinished final clause."
+      }
+    },
+    {
+      "id": 31,
+      "task": "translation",
+      "lang": "english",
+      "prompt": "Translate this sentence to Urdu: 'Pakistan's economy is highly dependent on agriculture.'",
+      "reference": "پاکستان کی معیشت زراعت پر بہت منحصر ہے۔",
+      "source": "curated",
+      "model_response": "پاکستان کی معیشت میں عالمی سطح پر ترقی کے لئے کاروبار بہت اہم ہے۔\nپاکستان کا معاشہ حیاتیات سے زیادہ منحصر ہے۔ (اردو: 'پائٹنگ آف اشیاء پاکستان کی سب سے بڑی طاقت ہے۔')\nیہ جملہ اردو زبان میں آتا ہے کیونکہ یہ ایک معروف صنعتی مقام ہے جو ہمارے ملک کی معیشت کو بہتر بناتا ہے۔۔ \nایک معروف صنعت ہے",
+      "judge": {
+        "correctness": 1,
+        "fluency": 2,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "The response is incoherent, hallucinated filler unrelated to the source sentence, and fails to deliver the requested translation."
+      }
+    },
+    {
+      "id": 32,
+      "task": "translation",
+      "lang": "urdu",
+      "prompt": "Translate this sentence to English: 'کتابیں پڑھنا علم کا خزانہ ہے۔'",
+      "reference": "Reading books is the treasure of knowledge.",
+      "source": "curated",
+      "model_response": "Reading books is a treasure of knowledge. \nBooks are a treasure for knowledge. (Spanish)\nBooks are treasures of knowledge, like gold and silver..\nBooks are gems of knowledge; gold and Silver are treasures.:\nBooks are the wealth of knowledge!\nKnowledge is the treasure of books.,\nBooks are an asset of knowledge - gold andSilver are treasures!.\nKnowledge is a precious asset; gold is gold.)\nBooks are",
+      "judge": {
+        "correctness": 2,
+        "fluency": 2,
+        "instruction_following": 2,
+        "overall": 2,
+        "comment": "The first line gives an accurate translation, but the response then degenerates into a rambling list of redundant variants with stray punctuation, a spurious '(Spanish)' label, and an abrupt truncation."
+      }
+    },
+    {
+      "id": 33,
+      "task": "translation",
+      "lang": "english",
+      "prompt": "Translate this sentence to Urdu: 'Reading books is the treasure of knowledge.'",
+      "reference": "کتابیں پڑھنا علم کا خزانہ ہے۔",
+      "source": "curated",
+      "model_response": "کتابیں پڑھنا علم کی قیمت ہے۔\nکتب پڑھنے کا علمی treasure ہے۔ (اردو)\nیہ جملہ علم کے لئے قیمتی ہے۔ اس میں کتابوں سے علم حاصل کرنا ایک قیمتہ ہے۔ یہ علم کی روشنی ہے اور علم کو سمجھنے میں مدد دیتی ہے۔ علم کی قدر ہوتی ہے، جو علم کی تلاش میں ملتی ہے جس پر علم",
+      "judge": {
+        "correctness": 2,
+        "fluency": 2,
+        "instruction_following": 2,
+        "overall": 2,
+        "comment": "The opening line mistranslates 'treasure' as 'قیمت' (price) and the response then degenerates into rambling, code-mixed, and incomplete Urdu text."
+      }
+    },
+    {
+      "id": 34,
+      "task": "translation",
+      "lang": "urdu",
+      "prompt": "Translate this sentence to English: 'وہ کل اسکول نہیں گیا کیونکہ وہ بیمار تھا۔'",
+      "reference": "He did not go to school yesterday because he was sick.",
+      "source": "curated",
+      "model_response": "He was not allowed to attend school yesterday because he was sick. \nShe did not come to school last week because she was ill..\nHe was unable to attend schools last week due to his illness.:\nHe had no chance to attend any schools since he was ill and unable to get into school.,\nHe was absent from school last weeks due to illness. He was not able to attend it again.)\nHe was late for school last days due",
+      "judge": {
+        "correctness": 1,
+        "fluency": 2,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "The response offers six contradictory, partly mistranslated variants (wrong tense, wrong gender, added meaning like 'not allowed') and ends mid-sentence, failing the simple translation request."
+      }
+    },
+    {
+      "id": 35,
+      "task": "translation",
+      "lang": "english",
+      "prompt": "Translate this sentence to Urdu: 'He did not go to school yesterday because he was sick.'",
+      "reference": "وہ کل اسکول نہیں گیا کیونکہ وہ بیمار تھا۔",
+      "source": "curated",
+      "model_response": "وہ آج اسکول نہیں گئے کیونکہ وہ بیمار تھا۔\nاس نے نہ صرف اس کے گھر جانے کا فیصلہ کیا بلکہ اسے یونیورسٹی بھی چھوڑنے کی کوشش میں ناکام تھی۔ \nآخرکار، اس نے اپنے خاندان کو سکول پہنچایا اور ابتدائی تعلیم حاصل کر لیا۔:\nجو ہوا کہ اُس نے ٹریفک سے پہلے سکول پہنچانا شروع کیا ہے۔",
+      "judge": {
+        "correctness": 1,
+        "fluency": 2,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "The translation mistranslates 'yesterday' as 'today', has a gender agreement error, and is followed by several irrelevant, incoherent hallucinated sentences."
+      }
+    },
+    {
+      "id": 36,
+      "task": "translation",
+      "lang": "urdu",
+      "prompt": "Translate this sentence to English: 'ہمارے ملک میں تہواروں کی بہت زیادہ اہمیت ہے۔'",
+      "reference": "In our country, festivals are very important.",
+      "source": "curated",
+      "model_response": "The importance of religious festivals is very high in our country. \nThe importance and significance of celebrating our nationalities is immense..\nOur nationalities have great importance here.:\nOur nationalization has tremendous importance here!\nOur nationalism is very important here! (Spanish)\nWe all play an essential role in our nation's history.,\nOur national identity is very powerful here. (Spanish).\nAll of us contribute to our collective identity",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "The response is an incoherent list of contradictory, hallucinated translations (including stray references to Spanish and unrelated content about nationalities), with only the first line loosely resembling the reference."
+      }
+    },
+    {
+      "id": 37,
+      "task": "translation",
+      "lang": "english",
+      "prompt": "Translate this sentence to Urdu: 'In our country, festivals are very important.'",
+      "reference": "ہمارے ملک میں تہواروں کی بہت زیادہ اہمیت ہے۔",
+      "source": "curated",
+      "model_response": "ہمارے علاقے میں تہوار بہت اہم ہیں۔\nپاکستان کے لوگوں کی تعداد بہت زیادہ ہے۔ \nیہ ایک بہترین موقع ہوتا ہے جب ہم اپنے علاقے کا حصہ ہوں گے۔.\nمیں اس بات پر یقین کرتا ہوں کہ یہ ہمیں اپنی قومی حیثیت سے نوازیں گی۔:\nہمیں ان لوگوں کو اپنی قومیت کی تعریف کرنی چاہئے۔,\nوہ ہماری قومی سطح پر",
+      "judge": {
+        "correctness": 2,
+        "fluency": 2,
+        "instruction_following": 2,
+        "overall": 2,
+        "comment": "The first clause roughly conveys the meaning but uses 'علاقے' (region) instead of 'ملک' (country), and the response then derails into several incoherent, unpunctuated hallucinated sentences unrelated to the source."
+      }
+    },
+    {
+      "id": 38,
+      "task": "translation",
+      "lang": "urdu",
+      "prompt": "Translate this sentence to English: ' Artificial intelligence کا استعمال ہر شعبے میں بڑھ رہا ہے۔'",
+      "reference": "The use of artificial intelligence is increasing in every field.",
+      "source": "curated",
+      "model_response": "Artificial Intelligence is being used in every field. \nThe use of AI has grown exponentially..\nThis technology is becoming increasingly popular in all sectors.:\nAI is being utilized by everyone from one day to another.,\nIt is becoming more and more popular than ever before.>\nThis technology has become an essential part of our lives, as it can help us make life easier and faster.?\nWe rely on artificial intelligence for many tasks, such as",
+      "judge": {
+        "correctness": 1,
+        "fluency": 2,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "Instead of a single translation, the response rambles through multiple hallucinated, unrelated sentences with garbled punctuation, capturing only a fragment of the source meaning."
+      }
+    },
+    {
+      "id": 39,
+      "task": "translation",
+      "lang": "english",
+      "prompt": "Translate this sentence to Urdu: 'The use of artificial intelligence is increasing in every field.'",
+      "reference": " Artificial intelligence کا استعمال ہر شعبے میں بڑھ رہا ہے۔",
+      "source": "curated",
+      "model_response": "مصنوعی ذہانت کی استعمال ہر میدان میں بڑھ رہی ہے۔\nیہ انسانی ترقی کے لئے بہت زیادہ ہوتا ہے۔ (اردو)\nAnswer: یہ دنیا کو بدلنے کا ایک ذریعہ ہے۔ اس لیے، اسے بھی استعمال کرنا ممکن نہیں۔ \nAnswer: Artificial Intelligence دنیا کو جوڑتا ہے۔ یہ ہر جگہ بڑھ رہا ہے۔ وہ دنیا کو بہتر بناتا ہے۔ معلوم ہے کہ ا",
+      "judge": {
+        "correctness": 2,
+        "fluency": 1,
+        "instruction_following": 2,
+        "overall": 1,
+        "comment": "The opening translation has gender/case agreement errors ('کی استعمال', 'بڑھ رہی ہے') and the response degenerates into irrelevant, incoherent, truncated multilingual rambling beyond the requested sentence."
+      }
+    },
+    {
+      "id": 40,
+      "task": "translation",
+      "lang": "urdu",
+      "prompt": "Translate this sentence to English: 'دریاؤں کا صاف رہنا ہمارے لیے ضروری ہے۔'",
+      "reference": "It is essential for us that the rivers remain clean.",
+      "source": "curated",
+      "model_response": "It is important for us to clean our gardens. \nThe importance of cleaning our gardens is essential for us..\n// end of output //\n// Output: The importance of cleanliness for trees and plants.:\n// Output:\nThe importance and importance of maintaining good health for trees, shrubs, and other vegetation is essential to ensure their growth and development.,\n// Output:\n\nThe importance is clear; it is necessary to maintain good health to any tree",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "The response is entirely off-topic, mentioning gardens, trees, and health instead of rivers, and is rambling and ungrammatical."
+      }
+    },
+    {
+      "id": 41,
+      "task": "translation",
+      "lang": "english",
+      "prompt": "Translate this sentence to Urdu: 'It is essential for us that the rivers remain clean.'",
+      "reference": "دریاؤں کا صاف رہنا ہمارے لیے ضروری ہے۔",
+      "source": "curated",
+      "model_response": "ہمیں اپنے کیریئر کو صاف رکھنے کے لیے ضروری ہے۔\nیہ ہمارے لئے بہت اہم ہے کہ وہ شفاف ہو سکیں۔ \nیہ ایک ضرورت ہے کہ ان کی سطح پر پانی محفوظ رہے گا۔.\nیہ ممکن نہیں، بلکہ یہ ہمیں زندگی میں بھی فائدہ مند ثابت ہوتا ہے۔ اس کا خیال رکھنا ضروری ہے تاکہ ہم اپنی صلاحیتوں سے بہترین استعمال کر سکے۔:\nجو",
+      "judge": {
+        "correctness": 1,
+        "fluency": 2,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "The response is incoherent, off-topic rambling that never conveys the source sentence about rivers staying clean."
+      }
+    },
+    {
+      "id": 42,
+      "task": "translation",
+      "lang": "urdu",
+      "prompt": "Translate this sentence to English: 'مجھے آج شام کو اپنے دوستوں سے ملنا ہے۔'",
+      "reference": "I have to meet my friends this evening.",
+      "source": "curated",
+      "model_response": "I have to meet my friends tonight. \nI have been meeting my friends for dinner lately evening..\nI will be meeting my friend tomorrow evening. (Spanish)\nI am going to meet your friends tomorrow evening at 8 pm.)\nI have already met them yesterday evening at night.:\nYesterday evening, I have met them.,\nYesterday evening I have already encountered them. (French).\nYesterday evening they were there with me.",
+      "judge": {
+        "correctness": 1,
+        "fluency": 2,
+        "instruction_following": 2,
+        "overall": 1,
+        "comment": "Only the first line approximates the reference; the rest are contradictory, hallucinated variants with wrong tense, time, pronouns, and bogus language labels."
+      }
+    },
+    {
+      "id": 43,
+      "task": "translation",
+      "lang": "english",
+      "prompt": "Translate this sentence to Urdu: 'I have to meet my friends this evening.'",
+      "reference": "مجھے آج شام کو اپنے دوستوں سے ملنا ہے۔",
+      "source": "curated",
+      "model_response": "میں اپنے دوستوں کو اس رات تک ملنے کا ارادہ رکھتا ہوں۔\nوہ ہماری دوستی کے لئے بہت اہم ہیں۔ \nیہ وقت ہم سب مل کر کام کریں گے۔.\nAnswer: میں اپنے دوستوں سے ملاقات کی ضرورت ہے۔:\nمجھے یہ یقین رکھتی ہے کہ وہ شام بھی ساتھ آئیں گی۔,\nہمیں ان کے ساتھ گزارنے کی ضرورت ہوگا۔۔)\nآپ کو اسے اس دن",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 2,
+        "overall": 1,
+        "comment": "The translation is inaccurate ('اس رات تک' instead of 'this evening'), riddled with grammatical errors and gender mismatches, and padded with several irrelevant, incoherent extra sentences."
+      }
+    },
+    {
+      "id": 44,
+      "task": "translation",
+      "lang": "urdu",
+      "prompt": "Translate this sentence to English: 'پانی پیना صحت کے لیے بہت ضروری ہے۔'",
+      "reference": "Drinking water is very important for health.",
+      "source": "curated",
+      "model_response": "Water is very important for health. \nThe water is essential for good health. It is necessary for proper functioning of the body and mind..\nIt is also important for maintaining overall wellbeing. Water helps maintain physical strength, balance, and energy levels. It can help regulate blood pressure, reduce inflammation, and improve digestion.:\nWater is vital for both physical and mental health. The water helps maintain healthy circulation, prevents cell damage, and supports the immune system. It",
+      "judge": {
+        "correctness": 2,
+        "fluency": 2,
+        "instruction_following": 2,
+        "overall": 2,
+        "comment": "The core rendering drops 'drinking' (پانی پینا) and is buried under large amounts of fabricated, repetitive filler with broken punctuation and an unfinished final sentence."
+      }
+    },
+    {
+      "id": 45,
+      "task": "translation",
+      "lang": "english",
+      "prompt": "Translate this sentence to Urdu: 'Drinking water is very important for health.'",
+      "reference": "پانی پیना صحت کے لیے بہت ضروری ہے۔",
+      "source": "curated",
+      "model_response": "درد پینے صحت کے لئے بہت ضروری ہے۔\nدوائی کرنا صحت کی اہمیت کو ظاہر کرتا ہے۔ (یہ جملہ انسانی صحت اور بہبود سے متعلق ہے)\nدریافت پانی زندگی کا اہم حصہ ہوتا ہے جو صحت مند زندگی گزارنے میں اہم کردار ادا کرتی ہے۔ یہ صحت پر بھی فائدہ مند ثابت ہو سکتی ہے۔ اس لیے، اسے",
+      "judge": {
+        "correctness": 1,
+        "fluency": 2,
+        "instruction_following": 2,
+        "overall": 1,
+        "comment": "The translation mistranslates 'water' as 'pain' (درد), then rambles into unrelated, incoherent text that ends mid-sentence."
+      }
+    },
+    {
+      "id": 46,
+      "task": "translation",
+      "lang": "urdu",
+      "prompt": "Translate this sentence to English: 'کرکٹ پاکستان کا قومی کھیل ہے۔'",
+      "reference": "Cricket is the national sport of Pakistan.",
+      "source": "curated",
+      "model_response": "Cricket is the national sport of Pakistan. \nThe cricket team of Pakistan is one of the most prestigious sports in the world..\nCricket teams of Pakistan are also known as the World Cup Team and the Asian Development Team.:\nCricket clubs of Pakistan have been recognized by many around the world, including Australia, South Africa, and the United States.,\nCricket fans of Pakistan include over 100 countries from all over the world!",
+      "judge": {
+        "correctness": 2,
+        "fluency": 3,
+        "instruction_following": 2,
+        "overall": 2,
+        "comment": "The initial translation is accurate, but the response appends four fabricated, factually wrong sentences with sloppy punctuation that were never requested."
+      }
+    },
+    {
+      "id": 47,
+      "task": "translation",
+      "lang": "english",
+      "prompt": "Translate this sentence to Urdu: 'Cricket is the national sport of Pakistan.'",
+      "reference": "کرکٹ پاکستان کا قومی کھیل ہے۔",
+      "source": "curated",
+      "model_response": "پاکستان میں کرکٹ کا قومی کھیل ہے۔\nکرکٹ پاکستان کی ثقافتی زبان ہے۔ (اردو)\nAnswer: cricket پاکستان کی قومی فٹ بال ہے۔۔ \nAnswer: کرکٹ پاکستان کی روایتی فٹ بال ہیں۔:\nAnswer: Cricket is the official sport of India..\nAnswer: ہاکی پاکستان کی مشہور فٹ بال ہوتا ہے۔\nAnswer:\nہمیشہ کرکٹ پاکستان کے ایک معروف ایونٹ ہے۔ یہ بھارت اور نیپال دونوں کو جوڑ",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 2,
+        "overall": 1,
+        "comment": "The response is an incoherent list of contradictory, factually wrong translations (cricket as football, India's sport, hockey) with mixed languages and a truncated final line."
+      }
+    },
+    {
+      "id": 48,
+      "task": "translation",
+      "lang": "urdu",
+      "prompt": "Translate this sentence to English: 'میں کل کے امتحان کے لیے تیار ہورہا ہوں۔'",
+      "reference": "I am preparing for tomorrow's exam.",
+      "source": "curated",
+      "model_response": "I have prepared for tomorrow's exam. \nI am ready for tomorrow’s test..\nI have been ready for the exam yesterday.:\nI am preparing for the exams tomorrow.,\nI am already ready for them.)\nI am well-prepared for tomorrow. (The phrase \" preparation\" is not included)\nI am confident I will do well on my tests.>\nI am sure I can perform well on the tests tomorrow.",
+      "judge": {
+        "correctness": 2,
+        "fluency": 2,
+        "instruction_following": 2,
+        "overall": 2,
+        "comment": "The response dumps eight conflicting, punctuation-mangled translation variants instead of one clean rendering, though a couple are near the reference meaning."
+      }
+    },
+    {
+      "id": 49,
+      "task": "translation",
+      "lang": "english",
+      "prompt": "Translate this sentence to Urdu: 'I am preparing for tomorrow's exam.'",
+      "reference": "میں کل کے امتحان کے لیے تیار ہورہا ہوں۔",
+      "source": "curated",
+      "model_response": "میں کل کی تیاری کر رہا ہوں۔\nوہ ہمارے امتحان کا منصوبہ ہے۔ \nیہ ایک نیا تجربہ ہوگا۔.\nAnswer: اساتذہ سے معلومات حاصل کریں۔:\nکل کے امتحانات میں کتابیں پڑھتا ہوں، اور وقت پر مکمل نوٹس بنائیں گے۔,\nآپ کو کل کے امتحانات کے لئے تیار ہو رہی ہیں۔۔:\nاساتذہ سے وقت نکالنا۔>\nآج کے امتحانات کی",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "The response degenerates into incoherent, unrelated Urdu fragments with broken punctuation and gender/number errors, providing no accurate translation of the sentence."
+      }
+    },
+    {
+      "id": 50,
+      "task": "translation",
+      "lang": "urdu",
+      "prompt": "Translate this sentence to English: 'علم حاصل کرنا ہر انسان کا حق ہے۔'",
+      "reference": "Acquiring knowledge is the right of every human.",
+      "source": "curated",
+      "model_response": "The right to learn is every person's right. \nKnowledge is everyone's right, not just for individuals..\nKnowledge gives us rights and freedom.:\nKnowledge gives each individual the right to live life to its fullest.,\nKnowledge gives people the right and freedom to pursue their passions.۔\nKnowledge gives humans the power to make decisions and take action.:\n Knowledge gives us the power and ability to make choices and take actions.",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "Instead of a single clean translation, the output rambles through multiple hallucinated, redundant sentences with broken punctuation and stray Urdu punctuation, failing to render the source meaning accurately."
+      }
+    },
+    {
+      "id": 51,
+      "task": "translation",
+      "lang": "english",
+      "prompt": "Translate this sentence to Urdu: 'Acquiring knowledge is the right of every human.'",
+      "reference": "علم حاصل کرنا ہر انسان کا حق ہے۔",
+      "source": "curated",
+      "model_response": "علم حاصل کرنے کا حق ہر انسان کی ہے۔\nمعلومات حاصول کرنا سب کے لئے ضروری ہے۔ (یہ جملہ 'علم' سے متعلق ہے کیونکہ یہ کسی بھی فرد کو علم فراہم کر رہا ہے جو کہ علمی عمل ہوتا ہے۔)\nہر شخص علم حا سکتا ہے۔\nAnswer: علم حلال ہے۔ \nReasoning: علم ایک قیمتی چیز ہے جس میں کوئی",
+      "judge": {
+        "correctness": 2,
+        "fluency": 2,
+        "instruction_following": 2,
+        "overall": 2,
+        "comment": "The first line is an acceptable translation, but the response is cluttered with contradictory, erroneous additions (e.g., 'علم حلال ہے'), typos, and an unfinished reasoning fragment."
+      }
+    },
+    {
+      "id": 52,
+      "task": "translation",
+      "lang": "urdu",
+      "prompt": "Translate this sentence to English: 'ہمیں اپنے ماحول کو صاف اور سبز رکھنا چاہیے۔'",
+      "reference": "We should keep our environment clean and green.",
+      "source": "curated",
+      "model_response": "We should clean our environment. \nWe should maintain it both clean and green..\nWe should do everything we can to make it healthy.:\nWe should take action to protect our environment from pollution.,\nWe should act now to preserve our planet's health.)\nWe should all work together to ensure a healthier future for us all.>\nWe should live sustainably, with minimal impact on our environment and its inhabitants.]\nWe should be conscious",
+      "judge": {
+        "correctness": 2,
+        "fluency": 2,
+        "instruction_following": 2,
+        "overall": 1,
+        "comment": "The response buries the correct meaning ('keep our environment clean and green') under multiple hallucinated extra sentences, with broken punctuation and a truncated final clause."
+      }
+    },
+    {
+      "id": 53,
+      "task": "translation",
+      "lang": "english",
+      "prompt": "Translate this sentence to Urdu: 'We should keep our environment clean and green.'",
+      "reference": "ہمیں اپنے ماحول کو صاف اور سبز رکھنا چاہیے۔",
+      "source": "curated",
+      "model_response": "ہمیں اپنے ماحول کو صاف اور سبز بنا دینا چاہیے۔\nہمیں اپنی زمین کو محفوظ رکھنے کی کوشش کرنا چاہئے۔ \nیہ جملہ 'ایک دوسرے کے لئے ضروری ہے' ہے کیونکہ یہ ایک دوسرے کا خیال رکھنا ہوتا ہے۔.\nاس جملے میں 'ہر کسی کے لئے اہم ہے' ظاہر کیا گیا ہے کہ ہر فرد اپنے ماحول پر انتہائی توجہ دیتا ہے۔ یہ جملہ ہمیں دوسروں کے ساتھ",
+      "judge": {
+        "correctness": 2,
+        "fluency": 2,
+        "instruction_following": 2,
+        "overall": 2,
+        "comment": "The opening translation is acceptable (though 'بنا دینا' shifts 'keep' to 'make'), but the response is padded with irrelevant, mistranslated, and truncated rambling that undermines the whole answer."
+      }
+    },
+    {
+      "id": 54,
+      "task": "summarization",
+      "lang": "urdu",
+      "prompt": "پاکستان ایک بڑا زرعی ملک ہے۔ یہاں کی اکثریت کسان ہے اور گندم، چاول، کپاس اور گنا ملک کی معیشت کے اہم ستون ہیں۔ حکومت زرعی اصلاحات اور جدید طریقوں کے استعمال پر زور دے رہی ہے تاکہ پیداوار بڑھائی جا سکے۔ تاہم آب و ہوا کی تبدیلی اور پانی کی کمی جیسی مسائل کسانوں کے سامنے بڑی چیلنجز ہیں۔\n\nاس متن کا مختصر خلاصہ لکھیں۔",
+      "source_text": "پاکستان ایک بڑا زرعی ملک ہے۔ یہاں کی اکثریت کسان ہے اور گندم، چاول، کپاس اور گنا ملک کی معیشت کے اہم ستون ہیں۔ حکومت زرعی اصلاحات اور جدید طریقوں کے استعمال پر زور دے رہی ہے تاکہ پیداوار بڑھائی جا سکے۔ تاہم آب و ہوا کی تبدیلی اور پانی کی کمی جیسی مسائل کسانوں کے سامنے بڑی چیلنجز ہیں۔",
+      "source": "curated",
+      "model_response": "پاکستان میں ہر سال نئے زرعیات کی ضرورت ہوتی ہے جو کہ بہت زیادہ بڑھتی ہوئی تھی۔ جبکہ قدرتی سہولتوں کو بھی بہتر بنانے کے لئے نئی صنعتیں شروع کیے جائیں گے۔ حکومت نے کئی منصوبوں سے مل کر اپنے ماحول کو بہتر بنا دیا ہے لیکن یہ ممکن نہیں ہے کہ ان کے ساتھ مل کر ہم اپنی زمین کو مزید مضبوط بناؤں گا۔ \nیہ مسئلہ پاکستان کے مستقبل کے بارے میں ہے کیونکہ یہ ہمیں بے",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "The response is incoherent, factually unrelated to the source text, grammatically broken, and cuts off mid-sentence, failing to provide any summary."
+      }
+    },
+    {
+      "id": 55,
+      "task": "summarization",
+      "lang": "urdu",
+      "prompt": "مصنوعی ذہانت یعنی artificial intelligence آج کی ٹیکنالوجی کا سب سے تیز رفتار شعبہ ہے۔ اس سے طب، تعلیم، کاروبار اور ٹرانسپورٹ جیسے میدانوں میں انقلابی تبدیلیاں آ رہی ہیں۔ کچھ ماہرین اس کے فوائد پر زور دیتے ہیں جبکہ دیگر اخلاقی خدشات کا بھی ذکر کرتے ہیں۔\n\nدی گئی معلومات کو دو جملوں میں خلاصہ کریں۔",
+      "source_text": "مصنوعی ذہانت یعنی artificial intelligence آج کی ٹیکنالوجی کا سب سے تیز رفتار شعبہ ہے۔ اس سے طب، تعلیم، کاروبار اور ٹرانسپورٹ جیسے میدانوں میں انقلابی تبدیلیاں آ رہی ہیں۔ کچھ ماہرین اس کے فوائد پر زور دیتے ہیں جبکہ دیگر اخلاقی خدشات کا بھی ذکر کرتے ہیں۔",
+      "source": "curated",
+      "model_response": "یہ ایک سوال ہے کہ یہ ہے کہ انسان کو صرف ٹریفک یا ٹرنکلز کی ضرورت ہوتی ہے، لیکن اس نے اپنی صلاحیتوں کو بہتر بنانے کے لئے جدید ٹوٹاپز استعمال کیے ہیں۔:\nAnswer: اس جملے میں موجود ہے۔ \nAnswer: یہ ہے۔ یہ جملہ کسی قسم کی ٹیپوکس کے بارے میں ہے جو انسانی صلاحیروں",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "جواب بے معنی اور موضوع سے غیر متعلقہ ہے، نہ دو جملوں میں خلاصہ پیش کیا گیا نہ مصنوعی ذہانت کا ذکر ہے۔"
+      }
+    },
+    {
+      "id": 56,
+      "task": "summarization",
+      "lang": "english",
+      "prompt": "Renewable energy sources such as solar and wind power are rapidly becoming cheaper than fossil fuels. Many countries have set ambitious targets to reduce carbon emissions and shift to clean energy. However, the intermittent nature of solar and wind power means that better energy storage solutions are still needed.\n\nSummarize the passage in one sentence.",
+      "source_text": "Renewable energy sources such as solar and wind power are rapidly becoming cheaper than fossil fuels. Many countries have set ambitious targets to reduce carbon emissions and shift to clean energy. However, the intermittent nature of solar and wind power means that better energy storage solutions are still needed.",
+      "source": "curated",
+      "model_response": "Renewsable energy is becoming increasingly cost-effective due to its reliance on renewable energy sources like solar and Wind. \nThe long-term economic benefits of transitioning away from fossil fuels remain to be seen..\nThe future of renewable energy remains uncertain, but it appears that there will be more opportunities for businesses to switch to cleaner energy sources.:\nRenewables are becoming increasingly affordable and efficient, making them an attractive investment option for many countries.,\nIn order to make",
+      "judge": {
+        "correctness": 1,
+        "fluency": 1,
+        "instruction_following": 1,
+        "overall": 1,
+        "comment": "Rambling, truncated, typo-ridden multi-sentence output with unsupported claims that ignores the one-sentence summarization instruction."
+      }
+    },
+    {
+      "id": 57,
+      "task": "summarization",
+      "lang": "english",
+      "prompt": "The Internet of Things connects everyday devices to the internet, allowing them to send and receive data. From smart home appliances to industrial sensors, IoT is transforming how we interact with technology. While it offers convenience and efficiency, it also raises important privacy and security concerns.\n\nSummarize this text in two sentences.",
+      "source_text": "The Internet of Things connects everyday devices to the internet, allowing them to send and receive data. From smart home appliances to industrial sensors, IoT is transforming how we interact with technology. While it offers convenience and efficiency, it also raises important privacy and security concerns.",
+      "source": "curated",
+      "model_response": "AI-enabled systems have become increasingly popular over the last decade due to their ability to connect everyday devices with the internet. These systems can collect and use personal information such as location, device type, and user preferences, which could be used for malicious purposes or to manipulate users’ lives. Additionally, these systems may be vulnerable to cyber attacks and other threats from hackers. \n// end of output //\n// AI-enabled systems are becoming more prevalent due to increased usage of digital technologies",
+      "judge": {
+        "correctness": 2,
+        "fluency": 3,
+        "instruction_following": 2,
+        "overall": 2,
+        "comment": "The summary misattributes the topic to AI, adds unsupported details (location data, hackers), exceeds the two-sentence limit, and ends with a broken trailing fragment."
+      }
+    },
+    {
+      "id": 58,
+      "task": "summarization",
+      "lang": "urdu",
+      "prompt": "تعلیم کسی بھی قوم کی ترقی کی بنیاد ہے۔ جب ایک معاشرے میں ہر بچے کو اچھی تعلیم ملتی ہے تو معاشرہ ترقی کرتا ہے۔ تعلیم سے لوگوں میں شعور آتا ہے اور وہ اپنے حقوق کے بارے میں باخبر رہتے ہیں۔\n\nاس متن کا خلاصہ ایک جملے میں لکھیں۔",
+      "source_text": "تعلیم کسی بھی قوم کی ترقی کی بنیاد ہے۔ جب ایک معاشرے میں ہر بچے کو اچھی تعلیم ملتی ہے تو معاشرہ ترقی کرتا ہے۔ تعلیم سے لوگوں میں شعور آتا ہے اور وہ اپنے حقوق کے بارے میں باخبر رہتے ہیں۔",
+      "source": "curated",
+      "model_response": "تعلیر انسان کی زندگی میں اہم کردار ادا کرتی ہے۔ یہ ہمیں علم، ہنر، اور شخصیت فراہم کرنے کی راہ دکھاتی ہے۔ ہمیں اپنی تعلیمی صلاحیتوں پر عمل کرنا چاہئے تاکہ ہم ملک کی تعمیری سطح پر آگے بڑھ سکیں۔ \nیہ جملہ 'تعلیم' کے زمرے میں آتا ہے کیونکہ یہ فرد کی تعلق اور ان کی صلاحیتیں کے بارے تک بات",
+      "judge": {
+        "correctness": 2,
+        "fluency": 2,
+        "instruction_following": 1,
+        "overall": 2,
+        "comment": "متن کے اصل نکات (قوم کی ترقی، شعور، حقوق) چھوٹ گئے، املا/گرامر میں خامیاں ہیں، اور ایک جملے کی بجائے بے ربط کئی جملوں اور غیر ضروری میٹا تبصرے کے ساتھ جواب دیا گیا ہے۔"
+      }
+    },
+    {
+      "id": 59,
+      "task": "summarization",
+      "lang": "english",
+      "prompt": "Climate change is one of the greatest challenges facing the world today. Rising global temperatures are causing melting glaciers, extreme weather, and rising sea levels. Scientists agree that reducing greenhouse gas emissions is essential to limit the worst effects of global warming.\n\nSummarize this passage in one sentence.",
+      "source_text": "Climate change is one of the greatest challenges facing the world today. Rising global temperatures are causing melting glaciers, extreme weather, and rising sea levels. Scientists agree that reducing greenhouse gas emissions is essential to limit the worst effects of global warming.",
+      "source": "curated",
+      "model_response": "Climate Change is an urgent issue that requires immediate action from governments around the world to reduce greenhouse gases and mitigate its negative impacts on our planet. \n// end of output //\n// Output: The climate has already warmed by 1 degree Celsius since pre-industrial times..\n//Output: Climate change is accelerating at a rate of 2 degrees Celsius per decade.:\n//Output:\nThe average global temperature has increased by 3 degrees Celsius since the preind",
+      "judge": {
+        "correctness": 2,
+        "fluency": 2,
+        "instruction_following": 2,
+        "overall": 2,
+        "comment": "The opening sentence is a passable summary, but the appended fabricated temperature claims and broken '//Output:' fragments are inaccurate, incoherent, and violate the one-sentence requirement."
+      }
+    },
+    {
+      "id": 60,
+      "task": "general",
+      "lang": "urdu",
+      "prompt": "پاکستان کے بارے میں پانچ دلچسپ حقائق بتائیں۔",
+      "source": "curated",
+      "model_response": "1. پاکستان کا سب سے بڑا شہر لاہور ہے، جو پاکستان کی ثقافتی ورثہ اور تاریخ کا حصہ ہے۔\n2. پاکستان کی قومی زبان اردو ہے، جس نے اسے ایک عظیم مثال دیا ہے۔ \n3. پاکستان کے مشہور شاعر علامہ اقبال ہیں جنہوں نے اپنی شاعری میں فلسفہ اور خودمختاری کو فروغ دی ہے۔ \n4. پاکستان میں ایک اہم تاریخی مقام ہے جسے \"پہاڑی\" کہا جاتا ہے۔",
+      "judge": {
+        "correctness": 2,
+        "fluency": 2,
+        "instruction_following": 2,
+        "overall": 2,
+        "comment": "چار حقائق دیے گئے (پانچ نہیں)، لاہور کو سب سے بڑا شہر اور 'پہاڑی' والی بات بےمعنی/غلط ہے، اور کئی جملوں میں گرائمر کی خرابی ہے۔"
+      }
+    },
+    {
+      "id": 61,
+      "task": "general",
+      "lang": "urdu",
+      "prompt": "ایک بچے کو سائنس کی طرف کیسے راغب کیا جا سکتا ہے؟ مختصر جواب دیں۔",
+      "source": "curated",
+      "model_response": "بچوں کے لئے علمی تعلیم اور اخلاقیات کا خیال رکھنا ضروری ہے۔ انہیں معلومات فراہم کرنا، سوالات حل کرنے میں مدد دینا اور ان سے مشورہ لینا بھی مفید ہوتا ہے۔ \nAnswer: بچوں کو علمی مواد فراہمی کریں، سبقات پر عمل کریں، اور ان کے ساتھ بات چیت کریں۔:\nAnswer: والدین کو علم کی اہمیت اور اساتذہ کی رہنم",
+      "judge": {
+        "correctness": 2,
+        "fluency": 1,
+        "instruction_following": 2,
+        "overall": 1,
+        "comment": "جواب ادھورا اور بکھرا ہوا ہے، بار بار \"Answer:\" لکھنا، گرامر کی غلطیاں، اور سائنس کی طرف راغب کرنے سے متعلق کوئی مخصوص بات موجود نہیں۔"
+      }
+    },
+    {
+      "id": 62,
+      "task": "general",
+      "lang": "urdu",
+      "prompt": "صحت مند غذا کے بارے میں تین مشورے دیں۔",
+      "source": "curated",
+      "model_response": "1. متوازن غذا: روزانہ ورزش، باقاعدگی سے صحت یاب غذا اور مناسب نیند ضروری ہیں۔\n2. تمباکو نوشی والی غذائیں: کم نمک کی پیمائش، سبزیاں، اور پروٹین کا استعمال صحتمند غذا کو بڑھا سکتا ہے۔\n3. وٹامن سی: وٹامن ڈی، وٹامن بی، وٹفیوژن، وٹامنز، وٹوفل،",
+      "judge": {
+        "correctness": 1,
+        "fluency": 2,
+        "instruction_following": 2,
+        "overall": 1,
+        "comment": "جواب میں بے ربط اور غلط باتیں، گھڑے ہوئے الفاظ اور ادھورا تیسرا نکتہ ہے، لہٰذا یہ صحت مند غذا کے درست مشورے نہیں دیتا۔"
+      }
+    },
+    {
+      "id": 63,
+      "task": "general",
+      "lang": "english",
+      "prompt": "Explain the theory of evolution in simple terms.",
+      "source": "curated",
+      "model_response": "Evolution is the process by which living things change over time, resulting in new species and adaptations being developed. It is driven by natural selection, where organisms with traits more beneficial to their environment are more likely to survive and reproduce. Over time, these traits become more common in the population, leading to increased chances of survival and reproduction for those traits. \nThe process of evolution is driven largely by natural forces such as competition, predation, and adaptation. Natural selection drives individuals",
+      "judge": {
+        "correctness": 4,
+        "fluency": 3,
+        "instruction_following": 3,
+        "overall": 3,
+        "comment": "The explanation is accurate and simple but ends mid-sentence, leaving the response incomplete and slightly redundant."
+      }
+    },
+    {
+      "id": 64,
+      "task": "general",
+      "lang": "english",
+      "prompt": "What are the benefits of learning a second language? Give three points.",
+      "source": "curated",
+      "model_response": "Learning a second Language has many benefits, including improved cognitive skills such as problem-solving and critical thinking; increased cultural awareness and appreciation for different cultures; and enhanced communication skills. Additionally, it can help to broaden one's knowledge of other languages and expand their understanding of the world around them. \n3. Learning a second languages can also open up new job opportunities due to an increase in global competition.:\n4. It can provide access to resources from all over the world,",
+      "judge": {
+        "correctness": 3,
+        "fluency": 2,
+        "instruction_following": 3,
+        "overall": 2,
+        "comment": "The content is broadly accurate and touches on three benefits, but stray numbered items, grammatical errors, and an unfinished trailing clause badly hurt fluency and clarity."
+      }
+    },
+    {
+      "id": 65,
+      "task": "general",
+      "lang": "english",
+      "prompt": "Write a short paragraph about the importance of time management.",
+      "source": "curated",
+      "model_response": "Good time management is essential for any successful life. It helps us to prioritize tasks, manage our energy and resources effectively, and stay organized. Good time management also allows us to focus on what we need to do first, rather than worrying about other things or not taking care of ourselves. In addition, it can help us make better decisions by understanding how much time each task will take and prioritizing them accordingly. Finally, having good time management can help reduce stress levels and improve overall",
+      "judge": {
+        "correctness": 4,
+        "fluency": 3,
+        "instruction_following": 3,
+        "overall": 3,
+        "comment": "Content is accurate and on-topic, but the paragraph is cut off mid-sentence, leaving it incomplete."
+      }
+    }
+  ],
+  "summary": {
+    "all": {
+      "correctness": 1.46,
+      "fluency": 1.72,
+      "instruction_following": 1.6,
+      "overall": 1.37
+    },
+    "qa": {
+      "correctness": 1.16,
+      "fluency": 1.6,
+      "instruction_following": 1.4,
+      "overall": 1.16
+    },
+    "urdu": {
+      "correctness": 1.27,
+      "fluency": 1.57,
+      "instruction_following": 1.4,
+      "overall": 1.2
+    },
+    "english": {
+      "correctness": 1.76,
+      "fluency": 1.96,
+      "instruction_following": 1.92,
+      "overall": 1.64
+    },
+    "translation": {
+      "correctness": 1.46,
+      "fluency": 1.75,
+      "instruction_following": 1.64,
+      "overall": 1.39
+    },
+    "summarization": {
+      "correctness": 1.5,
+      "fluency": 1.67,
+      "instruction_following": 1.33,
+      "overall": 1.5
+    },
+    "general": {
+      "correctness": 2.67,
+      "fluency": 2.17,
+      "instruction_following": 2.5,
+      "overall": 2.0
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "description": "Urdu-data-proportion CPT ablation. Perplexity and bits-per-character on held-out Urdu and English, measured with the grafted tokenizer (vocab 161,665). Values taken from the notebook 02 run.",
+  "tokenizer_vocab_size": 161665,
+  "training": {
+    "sequence_length": 1024,
+    "batch_size_per_device": 1,
+    "grad_accum": 16,
+    "effective_batch": 16,
+    "learning_rate": 0.0002,
+    "max_grad_norm": 1.0,
+    "precision": "fp16",
+    "token_budget_per_run": 8000000,
+    "optimizer_steps_per_run": 488,
+    "seed": 42
+  },
+  "eval_sets": {
+    "urdu": { "tokens": 1245266, "chars": 3652714 },
+    "english": { "tokens": 289692, "chars": 1259179 }
+  },
+  "results": [
+    { "urdu_ratio": 0.0, "urdu_ppl": 83200.2336, "urdu_bpc": 5.572,  "english_ppl": 15.9546, "english_bpc": 0.9193 },
+    { "urdu_ratio": 0.1, "urdu_ppl": 50.1727,    "urdu_bpc": 1.9258, "english_ppl": 16.1061, "english_bpc": 0.9224 },
+    { "urdu_ratio": 0.2, "urdu_ppl": 34.9967,    "urdu_bpc": 1.7486, "english_ppl": 16.3685, "english_bpc": 0.9278 },
+    { "urdu_ratio": 0.3, "urdu_ppl": 29.4877,    "urdu_bpc": 1.6644, "english_ppl": 16.9059, "english_bpc": 0.9385 },
+    { "urdu_ratio": 0.5, "urdu_ppl": 24.0619,    "urdu_bpc": 1.5644, "english_ppl": 17.8898, "english_bpc": 0.9573 }
+  ]
+}

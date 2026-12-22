@@ -1,0 +1,17 @@
+qwen vocab=151643 merges=151387 | a1 vocab=50000 merges=49743
+added=40602 dup=4853 skipped_missing_component=3781 -> new vocab=192245
+
+case                  chars   qwen  merge  a1pre | tok/char q m a1
+news                     84     51     30     30 |  0.61  0.36  0.36
+poetry                   82     60     27     27 |  0.73  0.33  0.33
+urdu_with_english        69     32     18     18 |  0.46  0.26  0.26
+roman_urdu               73     25     25     25 |  0.34  0.34  0.34
+numbers_dates            71     58     47     47 |  0.82  0.66  0.66
+diacritics               26     24     16     22 |  0.92  0.62  0.85
+personal_names           60     31     16     16 |  0.52  0.27  0.27
+urdu_para               162    107     50     50 |  0.66  0.31  0.31
+roundtrip OK   qwen
+roundtrip OK   merge
+roundtrip OK   a1pre
+english tok/char: [0.17, 0.17, 0.17]
+english roundtrip: True

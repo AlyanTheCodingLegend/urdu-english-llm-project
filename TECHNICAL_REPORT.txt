@@ -1,0 +1,378 @@
+================================================================================
+CS 417 - Natural Language Processing
+Semester Project: A Bilingual Urdu-English Instruction Assistant
+Adapting Qwen2.5-0.5B via Continual Pre-Training and Supervised Fine-Tuning
+================================================================================
+
+This document contains everything needed to write the technical report. All
+numbers below are taken from the actual runs (logs, result JSON files, and the
+published Hugging Face repository). Sections map to the required report topics:
+dataset statistics, hyperparameters, loss/PPL curves, evaluation results, and
+failure analysis.
+
+
+--------------------------------------------------------------------------------
+1. PROJECT OVERVIEW
+--------------------------------------------------------------------------------
+
+Goal: adapt the small open model Qwen2.5-0.5B into a bilingual assistant that
+follows instructions in both Urdu and English, answering in the language of the
+question.
+
+Two-stage adaptation:
+  Stage 1 - Continual Pre-Training (CPT): train the grafted-tokenizer model on a
+    mixed Urdu + English corpus so it learns Urdu representations while an
+    English replay buffer limits forgetting.
+  Stage 2 - Supervised Fine-Tuning (SFT): instruction-tune the CPT checkpoint on
+    a balanced bilingual instruction set in ChatML format with response-only loss.
+
+Two required experiments:
+  (a) Urdu-data-proportion ablation: CPT at Urdu ratios 0 / 10 / 20 / 30 / 50
+      percent, measuring both Urdu and English perplexity.
+  (b) CPT-then-SFT versus direct SFT on the original base model.
+
+Deliverables:
+  1. Clean, reproducible code repository (this repo).
+  2. Published model weights on Hugging Face.
+  3. This technical report (plain text).
+  4. A Streamlit bilingual chat demo (demo/app.py).
+
+
+--------------------------------------------------------------------------------
+2. APPROACH SUMMARY
+--------------------------------------------------------------------------------
+
+Base model: Qwen/Qwen2.5-0.5B. Config: vocab_size 151,936, hidden 896,
+intermediate 4864, 24 layers, 14 attention heads, 2 KV heads, tied embeddings,
+max_position_embeddings 32768, ChatML template.
+
+Pipeline:
+  1. Graft 10,000 Urdu BPE merges from the Assignment-1 tokenizer into Qwen's
+     tokenizer, then resize embeddings (section 3).
+  2. Tokenize Urdu and English corpora into separate memmap token streams
+     (section 4).
+  3. Continual pre-training with a configurable Urdu ratio; run the ablation
+     over five ratios (section 5).
+  4. Supervised fine-tuning of two arms: from the CPT checkpoint and from the
+     base model (section 6).
+  5. Evaluate with perplexity / bits-per-character and an LLM-as-judge on 65
+     bilingual prompts (section 7).
+  6. Publish the CPT-then-SFT model to Hugging Face and serve a Streamlit demo
+     (sections 8 and 9).
+
+Hardware: all training ran on Kaggle dual Nvidia T4 (16 GB each). The code pins
+a single GPU (CUDA_VISIBLE_DEVICES=0) because HF Trainer otherwise falls back to
+nn.DataParallel across both T4s, which was about 2.6x slower. fp16 is used
+because T4 is Turing (sm_75) and does not support bf16.
+
+
+--------------------------------------------------------------------------------
+3. TOKENIZER GRAFT
+--------------------------------------------------------------------------------
+
+Motivation: Qwen's tokenizer is English-centric and splits Urdu into many
+fragments (0.653 tokens per Urdu character), which weakens Urdu modeling and
+inflates sequence length. The Assignment-1 project trained a byte-level BPE
+Urdu tokenizer (vocabulary 50,000, merges 49,743) that compresses Urdu far
+better.
+
+Method: take the top 10,000 Urdu merges from the Assignment-1 tokenizer and add
+them to Qwen's tokenizer as new token ids (151,665 to 161,664). The model
+embedding table is then resized to match. English and Latin tokens are left
+untouched, so pretrained English weights stay aligned.
+
+Verification (data/tokenizer/graft_report.json):
+  base_vocab            151,643
+  grafted_vocab         161,643   (tokenizer level; model vocab is 161,665 after
+                                   special tokens are added)
+  requested merges      10,000
+  scanned               12,126
+  added                 10,000
+  duplicate             783
+  missing_component     685
+  not_urdu              658
+  first_id / last_id    151,665 / 161,664
+  latin_identical       true      (English tokens unchanged)
+  roundtrip_lossless    true      (encode/decode is lossless)
+  no_space_in_tokens    true
+  urdu_tok_per_char_base   0.6527
+  urdu_tok_per_char_grafted 0.3288
+  compression_ratio     1.985x
+
+Result: Urdu compression improves by about 2x while all English tokens and the
+pretrained weight alignment are preserved. The cost is 10,000 extra embedding
+rows (about 9M parameters), which is acceptable for a 0.5B model. A sweep showed
+the compression gain flattens past roughly 10,000 merges, so 10,000 was fixed.
+
+
+--------------------------------------------------------------------------------
+4. DATA
+--------------------------------------------------------------------------------
+
+4.1 CPT corpora (tokenized with the grafted tokenizer into memmap uint32
+streams; see data/tokens/meta.json):
+
+  Urdu (Assignment-1 native corpus):
+    train  108,561,190 tokens from 304,833 documents
+    val      1,246,389 tokens from   3,037 documents
+    test     1,091,525 tokens from   3,168 documents
+
+  English (Salesforce/wikitext wikitext-103-raw-v1, used as replay buffer):
+    train   47,211,159 tokens from 250,000 documents
+    val      2,371,582 tokens from  12,500 documents
+
+Keeping Urdu and English as separate token streams means the ratio ablation only
+needs to change one flag (--urdu-ratio); no re-tokenization is required.
+
+4.2 SFT instruction data (data/sft/sft_stats.json):
+
+  Urdu source:   large-traversaal/urdu-instruct (native Urdu instructions)
+  English source: tatsu-lab/alpaca
+
+  Built set:
+    train  58,800 examples  (29,404 Urdu / 29,396 English, balanced)
+    val     1,200 examples  (604 English / 596 Urdu)
+
+  Urdu categories:
+    translation     5,859
+    ethics          5,139
+    qa              4,753
+    reasoning       5,595
+    generation      3,496
+    classification  2,721
+    sentiment       2,437
+
+  Average user message 77.6 characters; average assistant response 180.2
+  characters.
+
+4.3 Evaluation prompts (data/eval/eval_prompts.json): 65 bilingual prompts.
+  By task: qa 25, translation 28, summarization 6, general 6.
+  By language: Urdu 40, English 25.
+  A few factual English prompts have an empty reference field; those are judged
+  on response quality alone.
+
+
+--------------------------------------------------------------------------------
+5. CONTINUAL PRE-TRAINING AND THE URDU-RATIO ABLATION
+--------------------------------------------------------------------------------
+
+5.1 Setup and hyperparameters (src/cpt.py):
+  model            Qwen2.5-0.5B with grafted tokenizer (embeddings resized
+                   151,936 -> 161,665)
+  mixing           each step samples tokens from the Urdu stream at ratio r and
+                   the English stream at (1 - r)
+  sequence length  1024
+  batch size       1 per device
+  grad accum       16  (effective batch 16)
+  learning rate    2e-4 with warmup and weight decay
+  max_grad_norm    1.0
+  precision        fp16
+  token budget     8,000,000 tokens per run -> 488 optimizer steps
+  seed             42
+  GPU              single T4 (CUDA_VISIBLE_DEVICES=0)
+
+Ablation ratios: r = 0.0, 0.1, 0.2, 0.3, 0.5.
+
+5.2 Results (outputs/ablation_summary.json, grafted vocab 161,665):
+
+  Urdu ratio | Urdu PPL   | Urdu BPC | English PPL | English BPC
+  -----------|------------|----------|-------------|------------
+  0 %        | 83,200.23  | 5.572    | 15.9546     | 0.9193
+  10 %       |     50.17  | 1.9258   | 16.1061     | 0.9224
+  20 %       |     35.00  | 1.7486   | 16.3685     | 0.9278
+  30 %       |     29.49  | 1.6644   | 16.9059     | 0.9385
+  50 %       |     24.06  | 1.5644   | 17.8898     | 0.9573
+
+  Evaluation sets: Urdu 1,245,266 tokens / 3,652,714 chars;
+                   English   289,692 tokens / 1,259,179 chars.
+
+5.3 Analysis:
+  - Urdu perplexity improves by about 3,400x from 0% to 50% (83,200 -> 24). At
+    0% Urdu the model has not seen Urdu tokens during CPT, so Urdu perplexity is
+    near random.
+  - English perplexity degrades by only about 12% from 0% to 50% (15.95 ->
+    17.89). The English replay buffer keeps catastrophic forgetting modest even
+    at a 50% Urdu mix.
+  - Bits-per-character tells the same story in a tokenizer-independent way:
+    Urdu BPC drops 5.572 -> 1.564 while English BPC rises only 0.919 -> 0.957.
+  - The 50% Urdu checkpoint (best Urdu, acceptable English) was carried forward
+    as the initialization for the CPT-then-SFT arm.
+
+5.4 Note on the stock-base baseline: the original Qwen2.5-0.5B with its original
+tokenizer was measured separately (Urdu PPL 15.43 / English PPL 14.53). These
+are not directly comparable to the grafted-tokenizer numbers above because the
+tokenizer differs. An optional in-notebook baseline eval crashed because
+eval_ppl.py does not resize embeddings; this does not affect any ablation
+result.
+
+
+--------------------------------------------------------------------------------
+6. SUPERVISED FINE-TUNING
+--------------------------------------------------------------------------------
+
+Setup (src/sft.py):
+  format           ChatML; a system prompt is injected at train time
+  loss masking     response-only: system and user tokens are masked with -100,
+                   only assistant response tokens contribute to the loss
+  max length       1024
+  batch size       1 per device, grad accum 16 (effective batch 16)
+  learning rate    1e-4
+  epochs           1
+  seed             42
+  steps            3,675 optimizer steps per arm (58,800 / 16)
+
+Two arms (the required CPT-then-SFT versus direct-SFT comparison):
+  Arm B (CPT -> SFT): initialized from outputs/cpt_urdu50, the 50% Urdu CPT
+    checkpoint.
+  Arm A (direct SFT): initialized from Qwen/Qwen2.5-0.5B base; embeddings are
+    resized 151,936 -> 161,665 to match the grafted tokenizer.
+
+Both arms produce a model with vocab_size 161,665. Each arm generated 65
+responses on the bilingual eval prompts.
+
+
+--------------------------------------------------------------------------------
+7. EVALUATION RESULTS
+--------------------------------------------------------------------------------
+
+7.1 Perplexity ablation: see section 5.2. This is the quantitative centerpiece
+of the report: it shows the Urdu-ratio trade-off and that the replay buffer
+limits English forgetting.
+
+7.2 Generation judged by an LLM:
+  Both arms generated responses to the 65 bilingual prompts. A judge model
+  scored each response on correctness, fluency, instruction following, and
+  overall, on a 1 to 5 scale. The judge runs behind an OpenAI-compatible
+  endpoint that exposes it under the model alias "Qwen4-Coding-P2"; that name
+  is only an alias registered on the serving endpoint. The underlying model is
+  Qwen4-35B-A3B, a 35B-parameter mixture-of-experts with roughly 3B active
+  parameters per token.
+
+  Three generation strategies were tried before settling on the final one:
+    1. Original greedy decoding with no repetition penalty produced degenerate
+       line-repetition loops (about 60 of 65 responses per arm).
+    2. Regeneration at 256 tokens with repetition_penalty 1.2 and
+       no_repeat_ngram_size 3 removed the literal loops but content still
+       degraded into incoherent fragments after a fluent prefix.
+    3. A short cap of 96 tokens (same penalty settings) gave the most usable
+       outputs and is reported as the final comparison.
+
+  Final comparison (short cap, 96 tokens), CPT-then-SFT versus direct SFT,
+  mean scores on the 1 to 5 scale:
+
+  Group          | CPT overall | Base overall | CPT corr | Base corr
+  ---------------|-------------|--------------|----------|----------
+  all            | 1.37        | 1.28         | 1.46     | 1.31
+  translation    | 1.39        | 1.14         | 1.46     | 1.18
+  urdu           | 1.20        | 1.10         | 1.27     | 1.12
+  english        | 1.64        | 1.56         | 1.76     | 1.60
+  qa             | 1.16        | 1.16         | 1.16     | 1.20
+  summarization  | 1.50        | 1.50         | 1.50     | 1.50
+  general        | 2.00        | 2.17         | 2.67     | 2.17
+
+  Reading:
+  - The CPT-then-SFT arm beats the direct-SFT arm on the overall score (1.37
+    versus 1.28) and on correctness, fluency, and instruction following in
+    aggregate.
+  - The largest gap is on translation (1.39 versus 1.14 overall), which makes
+    sense: CPT exposed the model to Urdu text before instruction tuning.
+  - Urdu and English both favor CPT; qa and summarization are ties; general
+    slightly favors the base arm.
+  - Absolute scores are low (roughly 1.1 to 2.0 on a 1 to 5 scale). This
+    reflects the 0.5B capacity ceiling, discussed in section 10. The meaningful
+    signal is the relative CPT-over-base advantage, not the absolute level.
+
+
+--------------------------------------------------------------------------------
+8. PUBLISHED MODEL (HUGGING FACE)
+--------------------------------------------------------------------------------
+
+Repository: https://huggingface.co/alyanmemon/qwen2.5-0.5b-urdu-en (public).
+
+The uploaded weights are the CPT-then-SFT arm (outputs/sft_from_cpt). Files:
+  README.md              model card
+  config.json            model configuration (vocab_size 161,665)
+  model.safetensors      weights (about 2 GB)
+  tokenizer.json         grafted tokenizer
+  tokenizer_config.json  tokenizer configuration
+  chat_template.jinja    ChatML template
+  graft_report.json      tokenizer graft statistics
+  generation_config.json decoding defaults
+  args.json              training arguments
+  sft_meta.json          SFT dataset metadata
+
+
+--------------------------------------------------------------------------------
+9. STREAMLIT DEMO
+--------------------------------------------------------------------------------
+
+demo/app.py loads the Hugging Face model and serves a bilingual chat interface.
+It answers in the language of the question. Features:
+  - Chat history with user and assistant turns.
+  - Clickable example prompts in both languages.
+  - Sidebar controls for max new tokens, temperature, top-p, and repetition
+    penalty (temperature 0 gives greedy decoding).
+  - Automatic device selection: GPU when available, otherwise CPU.
+
+Run locally with:  streamlit run demo/app.py
+
+
+--------------------------------------------------------------------------------
+10. FAILURE ANALYSIS AND LIMITATIONS
+--------------------------------------------------------------------------------
+
+  - Capacity ceiling. At 0.5B parameters both arms degenerate on long free-form
+    generation: after a fluent opening they drift into repetition or unrelated
+    fragments. Both arms degrade in the same way, which points to model size
+    rather than a sampling bug. Capping generation length and applying a
+    repetition penalty produces the most usable outputs.
+  - Forgetting is reduced but not eliminated. English perplexity rises about 12%
+    at a 50% Urdu mix despite the replay buffer.
+  - Judge scores are low in absolute terms because of the small model. The
+    CPT-over-base advantage is the reliable signal.
+  - Tokenizer comparability. Grafted-tokenizer perplexities are not directly
+    comparable to original-tokenizer baselines; bits-per-character is reported
+    alongside perplexity to give a fairer cross-model view.
+  - Data coverage. Urdu instruction data is native (large-traversaal) while the
+    English side uses Alpaca; style and domain differ between the two.
+
+
+--------------------------------------------------------------------------------
+11. REPRODUCIBILITY
+--------------------------------------------------------------------------------
+
+Executed notebooks (notebooks/), run on Kaggle dual T4 in this order:
+  01_setup_and_data     graft tokenizer, build token streams, SFT data, prompts
+  02_cpt_ablation       five-ratio CPT ablation + perplexity evaluation
+  03_sft_and_eval       two SFT arms + response generation
+  04_upload_hf          publish the model to Hugging Face
+  05_regen_responses    regenerate responses with the final decoding settings
+
+Supporting code:
+  src/                  all pipeline scripts (graft, preprocess, cpt, sft,
+                        eval_ppl, generate, eval_llm, upload_hf, data builders)
+  tools/                LLM-judge orchestration (run_judging.py)
+  Assignment1_UrduBPE/  the Assignment-1 Urdu BPE tokenizer used for the graft
+  demo/                 the Streamlit app
+
+The Kaggle dataset dagoat15/urdu-en-llm holds the corpora and code. Local
+judging uses tools/run_judging.py against an OpenAI-compatible judge endpoint.
+
+
+--------------------------------------------------------------------------------
+12. REPOSITORY LAYOUT
+--------------------------------------------------------------------------------
+
+  src/                  pipeline scripts
+  notebooks/            executed deliverable notebooks (01 to 05)
+  demo/                 Streamlit bilingual chat app
+  data/tokenizer/       grafted tokenizer + graft_report.json
+  data/tokens/          memmap token streams + meta.json (large, local only)
+  data/sft/             SFT dataset + sft_stats.json
+  data/eval/            eval_prompts.json + english_test.txt
+  Assignment1_UrduBPE/  Assignment-1 Urdu BPE tokenizer
+  tools/                run_judging.py (LLM-judge orchestration)
+
+================================================================================
+END OF TECHNICAL REPORT
+================================================================================

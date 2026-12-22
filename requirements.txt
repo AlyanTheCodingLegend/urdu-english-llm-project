@@ -1,0 +1,13 @@
+# Core training / evaluation pipeline (src/).
+# All training ran on Kaggle dual Nvidia T4 (16 GB) with fp16; a single GPU is
+# pinned (CUDA_VISIBLE_DEVICES=0) to avoid an nn.DataParallel slowdown.
+# The Streamlit demo has its own, smaller dependency list in demo/requirements.txt.
+
+torch>=2.2
+transformers>=4.56
+datasets>=2.20
+accelerate>=0.30
+huggingface_hub>=0.23
+requests>=2.31
+numpy>=1.26
+tqdm>=4.66

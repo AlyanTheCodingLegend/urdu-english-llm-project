@@ -1,0 +1,511 @@
+[
+  {
+    "id": 1,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "لیزر کی پوری اصطلاح کیا ہے؟",
+    "reference": "لیزر کی پوری اصطلاح \"Light Amplification by Stimulated Emission of Radiation\" ہے۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 2,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "قلب کی دھڑکنیں جسم میں کیا کرتا ہیں؟",
+    "reference": "قلب کی دھڑکنیں خون کو جسم کے مختلف حصوں تک پمپ کرتی ہیں۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 3,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "چاند کے پہلے قدم کس نے اور کب رکھے؟",
+    "reference": "نیل آرمسٹرانگ نے 20 جولائی 1969 کو چاند پر پہلے قدم رکھے۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 4,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "کس دریا سے مصر کی زندگی منسلک ہے؟",
+    "reference": "مصر کی زندگی دریائے نیل سے منسلک ہے۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 5,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "السی کی کونسی بیماری ہے؟",
+    "reference": "الزیمر ایک دماغی بیماری ہے جو یادداشت، سوچنے کی صلاحیت اور طرز عمل پر اثر انداز ہوتی ہے، اور یہ عمر بڑھنے کے ساتھ زیادہ عام ہوتی ہے۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 6,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "دم گھٹنے کی حالت میں پہلا امداد کا اسلام کیا ہے؟",
+    "reference": "دم گھٹنے کی حالت میں پہلا امداد کا اسلام یہ ہے کہ مریض کو سیدھا بٹھائیں اور پیچھے سے جھک کر پیٹ کے اوپر زور دیں یا ہیملچ مینور (Heimlich maneuver) اپنائیں۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 7,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "اولمپکس کے حلقے کتنے اور کس رنگ کے ہوتے ہیں؟",
+    "reference": "اولمپکس کے حلقے پانچ ہوتے ہیں اور ان کے رنگ نیلا، پیلا، کالا، سبز، اور سرخ ہوتے ہیں۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 8,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "کشمیر کے مسئلے پر اقوام متحدہ کی قرارداد کب منظور ہوئی؟",
+    "reference": "کشمیر کے مسئلے پر اقوام متحدہ کی قرارداد 1948 میں منظور ہوئی۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 9,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "جاذب نظر بنانے والے جسم میں کون سی خاصیت ہوتی ہے؟",
+    "reference": "جاذب نظر بنانے والے جسم میں روشنی کو جذب کرنے کی صلاحیت ہوتی ہے۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 10,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "کراچی کی مشہور فوڈ اسٹریٹ کون سی ہے؟",
+    "reference": "کراچی کی مشہور فوڈ اسٹریٹ برنس روڈ ہے۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 11,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "برصغیر پاک و ہند کی آزادی کی تحریک کس نے شروع کی؟",
+    "reference": "برصغیر پاک و ہند کی آزادی کی تحریک محمد علی جناح اور ان کے ساتھیوں نے شروع کی تھی۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 12,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "مارشل لاء کب متعارف ہوا؟",
+    "reference": "پاکستان میں پہلا مارشل لاء 1958 میں متعارف ہوا۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 13,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "نیل کے بغیر سبز پودے اپنا کھانا کیسے بناتے ہیں؟",
+    "reference": "سبز پودے کلوروفل اور سورج کی روشنی کی مدد سے فوٹو سنشیسس کے عمل کے ذریعے اپنا کھانا بناتے ہیں۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 14,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "امن کا نوبل انعام کس سال شروع کیا گیا؟",
+    "reference": "امن کا نوبل انعام 1901 میں شروع کیا گیا تھا۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 15,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "ابتدائی طبی امداد کے اصول بتائیں۔",
+    "reference": "ابتدائی طبی امداد میں عام طور پر بیہوشی کی حالت میں سانس کی بحالی، خون بہنے پر دباؤ ڈالنا، اور زخموں کی صفائی شامل ہیں۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 16,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "کیا آپ جانتے ہیں کہ کمپیوٹر کے موجد کون ہیں؟",
+    "reference": "کمپیوٹر کے موجد چارلس بیبج کو مانا جاتا ہے۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 17,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "ماؤ نٹ ایورسٹ کی اونچائی کتنی ہے؟",
+    "reference": "ماؤنٹ ایورسٹ کی اونچائی 8,848 میٹر ہے۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 18,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "اوزون تہہ کی حفاظت میں کون سا گیس اہم کردار ادا کرتا ہے؟",
+    "reference": "اوزون تہہ کی حفاظت میں اوزون گیس (O₃) اہم کردار ادا کرتا ہے۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 19,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "جاذب ثقل کو بیان کریں۔",
+    "reference": "جاذب ثقل وہ قوت ہے جو دو اجسام کو ایک دوسرے کی طرف کھینچتی ہے، اور یہ زمین کی سطح پر چیزوں کا وزن پیدا کرتی ہے۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 20,
+    "task": "qa",
+    "lang": "urdu",
+    "prompt": "شورش کاشمیری کون تھے؟",
+    "reference": "شورش کاشمیری پاکستان کے ایک معروف شاعر، صحافی، اور سیاسی رہنما تھے۔",
+    "source": "alif_test"
+  },
+  {
+    "id": 21,
+    "task": "qa",
+    "lang": "english",
+    "prompt": "What is the capital of Pakistan?",
+    "source": "curated"
+  },
+  {
+    "id": 22,
+    "task": "qa",
+    "lang": "english",
+    "prompt": "Name two primary colors.",
+    "source": "curated"
+  },
+  {
+    "id": 23,
+    "task": "qa",
+    "lang": "english",
+    "prompt": "Why is the sky blue?",
+    "source": "curated"
+  },
+  {
+    "id": 24,
+    "task": "qa",
+    "lang": "english",
+    "prompt": "What is photosynthesis?",
+    "source": "curated"
+  },
+  {
+    "id": 25,
+    "task": "qa",
+    "lang": "english",
+    "prompt": "Who wrote the national anthem of Pakistan?",
+    "source": "curated"
+  },
+  {
+    "id": 26,
+    "task": "translation",
+    "lang": "urdu",
+    "prompt": "Translate this sentence to English: 'آج موسم بہت خوبصورت ہے اور سورج چمک رہا ہے۔'",
+    "reference": "The weather is very beautiful today and the sun is shining.",
+    "source": "curated"
+  },
+  {
+    "id": 27,
+    "task": "translation",
+    "lang": "english",
+    "prompt": "Translate this sentence to Urdu: 'The weather is very beautiful today and the sun is shining.'",
+    "reference": "آج موسم بہت خوبصورت ہے اور سورج چمک رہا ہے۔",
+    "source": "curated"
+  },
+  {
+    "id": 28,
+    "task": "translation",
+    "lang": "urdu",
+    "prompt": "Translate this sentence to English: 'میں ہر صبح چھ بجے اٹھتا ہوں اور ورزش کرتا ہوں۔'",
+    "reference": "I wake up at six every morning and exercise.",
+    "source": "curated"
+  },
+  {
+    "id": 29,
+    "task": "translation",
+    "lang": "english",
+    "prompt": "Translate this sentence to Urdu: 'I wake up at six every morning and exercise.'",
+    "reference": "میں ہر صبح چھ بجے اٹھتا ہوں اور ورزش کرتا ہوں۔",
+    "source": "curated"
+  },
+  {
+    "id": 30,
+    "task": "translation",
+    "lang": "urdu",
+    "prompt": "Translate this sentence to English: 'پاکستان کی معیشت زراعت پر بہت منحصر ہے۔'",
+    "reference": "Pakistan's economy is highly dependent on agriculture.",
+    "source": "curated"
+  },
+  {
+    "id": 31,
+    "task": "translation",
+    "lang": "english",
+    "prompt": "Translate this sentence to Urdu: 'Pakistan's economy is highly dependent on agriculture.'",
+    "reference": "پاکستان کی معیشت زراعت پر بہت منحصر ہے۔",
+    "source": "curated"
+  },
+  {
+    "id": 32,
+    "task": "translation",
+    "lang": "urdu",
+    "prompt": "Translate this sentence to English: 'کتابیں پڑھنا علم کا خزانہ ہے۔'",
+    "reference": "Reading books is the treasure of knowledge.",
+    "source": "curated"
+  },
+  {
+    "id": 33,
+    "task": "translation",
+    "lang": "english",
+    "prompt": "Translate this sentence to Urdu: 'Reading books is the treasure of knowledge.'",
+    "reference": "کتابیں پڑھنا علم کا خزانہ ہے۔",
+    "source": "curated"
+  },
+  {
+    "id": 34,
+    "task": "translation",
+    "lang": "urdu",
+    "prompt": "Translate this sentence to English: 'وہ کل اسکول نہیں گیا کیونکہ وہ بیمار تھا۔'",
+    "reference": "He did not go to school yesterday because he was sick.",
+    "source": "curated"
+  },
+  {
+    "id": 35,
+    "task": "translation",
+    "lang": "english",
+    "prompt": "Translate this sentence to Urdu: 'He did not go to school yesterday because he was sick.'",
+    "reference": "وہ کل اسکول نہیں گیا کیونکہ وہ بیمار تھا۔",
+    "source": "curated"
+  },
+  {
+    "id": 36,
+    "task": "translation",
+    "lang": "urdu",
+    "prompt": "Translate this sentence to English: 'ہمارے ملک میں تہواروں کی بہت زیادہ اہمیت ہے۔'",
+    "reference": "In our country, festivals are very important.",
+    "source": "curated"
+  },
+  {
+    "id": 37,
+    "task": "translation",
+    "lang": "english",
+    "prompt": "Translate this sentence to Urdu: 'In our country, festivals are very important.'",
+    "reference": "ہمارے ملک میں تہواروں کی بہت زیادہ اہمیت ہے۔",
+    "source": "curated"
+  },
+  {
+    "id": 38,
+    "task": "translation",
+    "lang": "urdu",
+    "prompt": "Translate this sentence to English: ' Artificial intelligence کا استعمال ہر شعبے میں بڑھ رہا ہے۔'",
+    "reference": "The use of artificial intelligence is increasing in every field.",
+    "source": "curated"
+  },
+  {
+    "id": 39,
+    "task": "translation",
+    "lang": "english",
+    "prompt": "Translate this sentence to Urdu: 'The use of artificial intelligence is increasing in every field.'",
+    "reference": " Artificial intelligence کا استعمال ہر شعبے میں بڑھ رہا ہے۔",
+    "source": "curated"
+  },
+  {
+    "id": 40,
+    "task": "translation",
+    "lang": "urdu",
+    "prompt": "Translate this sentence to English: 'دریاؤں کا صاف رہنا ہمارے لیے ضروری ہے۔'",
+    "reference": "It is essential for us that the rivers remain clean.",
+    "source": "curated"
+  },
+  {
+    "id": 41,
+    "task": "translation",
+    "lang": "english",
+    "prompt": "Translate this sentence to Urdu: 'It is essential for us that the rivers remain clean.'",
+    "reference": "دریاؤں کا صاف رہنا ہمارے لیے ضروری ہے۔",
+    "source": "curated"
+  },
+  {
+    "id": 42,
+    "task": "translation",
+    "lang": "urdu",
+    "prompt": "Translate this sentence to English: 'مجھے آج شام کو اپنے دوستوں سے ملنا ہے۔'",
+    "reference": "I have to meet my friends this evening.",
+    "source": "curated"
+  },
+  {
+    "id": 43,
+    "task": "translation",
+    "lang": "english",
+    "prompt": "Translate this sentence to Urdu: 'I have to meet my friends this evening.'",
+    "reference": "مجھے آج شام کو اپنے دوستوں سے ملنا ہے۔",
+    "source": "curated"
+  },
+  {
+    "id": 44,
+    "task": "translation",
+    "lang": "urdu",
+    "prompt": "Translate this sentence to English: 'پانی پیना صحت کے لیے بہت ضروری ہے۔'",
+    "reference": "Drinking water is very important for health.",
+    "source": "curated"
+  },
+  {
+    "id": 45,
+    "task": "translation",
+    "lang": "english",
+    "prompt": "Translate this sentence to Urdu: 'Drinking water is very important for health.'",
+    "reference": "پانی پیना صحت کے لیے بہت ضروری ہے۔",
+    "source": "curated"
+  },
+  {
+    "id": 46,
+    "task": "translation",
+    "lang": "urdu",
+    "prompt": "Translate this sentence to English: 'کرکٹ پاکستان کا قومی کھیل ہے۔'",
+    "reference": "Cricket is the national sport of Pakistan.",
+    "source": "curated"
+  },
+  {
+    "id": 47,
+    "task": "translation",
+    "lang": "english",
+    "prompt": "Translate this sentence to Urdu: 'Cricket is the national sport of Pakistan.'",
+    "reference": "کرکٹ پاکستان کا قومی کھیل ہے۔",
+    "source": "curated"
+  },
+  {
+    "id": 48,
+    "task": "translation",
+    "lang": "urdu",
+    "prompt": "Translate this sentence to English: 'میں کل کے امتحان کے لیے تیار ہورہا ہوں۔'",
+    "reference": "I am preparing for tomorrow's exam.",
+    "source": "curated"
+  },
+  {
+    "id": 49,
+    "task": "translation",
+    "lang": "english",
+    "prompt": "Translate this sentence to Urdu: 'I am preparing for tomorrow's exam.'",
+    "reference": "میں کل کے امتحان کے لیے تیار ہورہا ہوں۔",
+    "source": "curated"
+  },
+  {
+    "id": 50,
+    "task": "translation",
+    "lang": "urdu",
+    "prompt": "Translate this sentence to English: 'علم حاصل کرنا ہر انسان کا حق ہے۔'",
+    "reference": "Acquiring knowledge is the right of every human.",
+    "source": "curated"
+  },
+  {
+    "id": 51,
+    "task": "translation",
+    "lang": "english",
+    "prompt": "Translate this sentence to Urdu: 'Acquiring knowledge is the right of every human.'",
+    "reference": "علم حاصل کرنا ہر انسان کا حق ہے۔",
+    "source": "curated"
+  },
+  {
+    "id": 52,
+    "task": "translation",
+    "lang": "urdu",
+    "prompt": "Translate this sentence to English: 'ہمیں اپنے ماحول کو صاف اور سبز رکھنا چاہیے۔'",
+    "reference": "We should keep our environment clean and green.",
+    "source": "curated"
+  },
+  {
+    "id": 53,
+    "task": "translation",
+    "lang": "english",
+    "prompt": "Translate this sentence to Urdu: 'We should keep our environment clean and green.'",
+    "reference": "ہمیں اپنے ماحول کو صاف اور سبز رکھنا چاہیے۔",
+    "source": "curated"
+  },
+  {
+    "id": 54,
+    "task": "summarization",
+    "lang": "urdu",
+    "prompt": "پاکستان ایک بڑا زرعی ملک ہے۔ یہاں کی اکثریت کسان ہے اور گندم، چاول، کپاس اور گنا ملک کی معیشت کے اہم ستون ہیں۔ حکومت زرعی اصلاحات اور جدید طریقوں کے استعمال پر زور دے رہی ہے تاکہ پیداوار بڑھائی جا سکے۔ تاہم آب و ہوا کی تبدیلی اور پانی کی کمی جیسی مسائل کسانوں کے سامنے بڑی چیلنجز ہیں۔\n\nاس متن کا مختصر خلاصہ لکھیں۔",
+    "source_text": "پاکستان ایک بڑا زرعی ملک ہے۔ یہاں کی اکثریت کسان ہے اور گندم، چاول، کپاس اور گنا ملک کی معیشت کے اہم ستون ہیں۔ حکومت زرعی اصلاحات اور جدید طریقوں کے استعمال پر زور دے رہی ہے تاکہ پیداوار بڑھائی جا سکے۔ تاہم آب و ہوا کی تبدیلی اور پانی کی کمی جیسی مسائل کسانوں کے سامنے بڑی چیلنجز ہیں۔",
+    "source": "curated"
+  },
+  {
+    "id": 55,
+    "task": "summarization",
+    "lang": "urdu",
+    "prompt": "مصنوعی ذہانت یعنی artificial intelligence آج کی ٹیکنالوجی کا سب سے تیز رفتار شعبہ ہے۔ اس سے طب، تعلیم، کاروبار اور ٹرانسپورٹ جیسے میدانوں میں انقلابی تبدیلیاں آ رہی ہیں۔ کچھ ماہرین اس کے فوائد پر زور دیتے ہیں جبکہ دیگر اخلاقی خدشات کا بھی ذکر کرتے ہیں۔\n\nدی گئی معلومات کو دو جملوں میں خلاصہ کریں۔",
+    "source_text": "مصنوعی ذہانت یعنی artificial intelligence آج کی ٹیکنالوجی کا سب سے تیز رفتار شعبہ ہے۔ اس سے طب، تعلیم، کاروبار اور ٹرانسپورٹ جیسے میدانوں میں انقلابی تبدیلیاں آ رہی ہیں۔ کچھ ماہرین اس کے فوائد پر زور دیتے ہیں جبکہ دیگر اخلاقی خدشات کا بھی ذکر کرتے ہیں۔",
+    "source": "curated"
+  },
+  {
+    "id": 56,
+    "task": "summarization",
+    "lang": "english",
+    "prompt": "Renewable energy sources such as solar and wind power are rapidly becoming cheaper than fossil fuels. Many countries have set ambitious targets to reduce carbon emissions and shift to clean energy. However, the intermittent nature of solar and wind power means that better energy storage solutions are still needed.\n\nSummarize the passage in one sentence.",
+    "source_text": "Renewable energy sources such as solar and wind power are rapidly becoming cheaper than fossil fuels. Many countries have set ambitious targets to reduce carbon emissions and shift to clean energy. However, the intermittent nature of solar and wind power means that better energy storage solutions are still needed.",
+    "source": "curated"
+  },
+  {
+    "id": 57,
+    "task": "summarization",
+    "lang": "english",
+    "prompt": "The Internet of Things connects everyday devices to the internet, allowing them to send and receive data. From smart home appliances to industrial sensors, IoT is transforming how we interact with technology. While it offers convenience and efficiency, it also raises important privacy and security concerns.\n\nSummarize this text in two sentences.",
+    "source_text": "The Internet of Things connects everyday devices to the internet, allowing them to send and receive data. From smart home appliances to industrial sensors, IoT is transforming how we interact with technology. While it offers convenience and efficiency, it also raises important privacy and security concerns.",
+    "source": "curated"
+  },
+  {
+    "id": 58,
+    "task": "summarization",
+    "lang": "urdu",
+    "prompt": "تعلیم کسی بھی قوم کی ترقی کی بنیاد ہے۔ جب ایک معاشرے میں ہر بچے کو اچھی تعلیم ملتی ہے تو معاشرہ ترقی کرتا ہے۔ تعلیم سے لوگوں میں شعور آتا ہے اور وہ اپنے حقوق کے بارے میں باخبر رہتے ہیں۔\n\nاس متن کا خلاصہ ایک جملے میں لکھیں۔",
+    "source_text": "تعلیم کسی بھی قوم کی ترقی کی بنیاد ہے۔ جب ایک معاشرے میں ہر بچے کو اچھی تعلیم ملتی ہے تو معاشرہ ترقی کرتا ہے۔ تعلیم سے لوگوں میں شعور آتا ہے اور وہ اپنے حقوق کے بارے میں باخبر رہتے ہیں۔",
+    "source": "curated"
+  },
+  {
+    "id": 59,
+    "task": "summarization",
+    "lang": "english",
+    "prompt": "Climate change is one of the greatest challenges facing the world today. Rising global temperatures are causing melting glaciers, extreme weather, and rising sea levels. Scientists agree that reducing greenhouse gas emissions is essential to limit the worst effects of global warming.\n\nSummarize this passage in one sentence.",
+    "source_text": "Climate change is one of the greatest challenges facing the world today. Rising global temperatures are causing melting glaciers, extreme weather, and rising sea levels. Scientists agree that reducing greenhouse gas emissions is essential to limit the worst effects of global warming.",
+    "source": "curated"
+  },
+  {
+    "id": 60,
+    "task": "general",
+    "lang": "urdu",
+    "prompt": "پاکستان کے بارے میں پانچ دلچسپ حقائق بتائیں۔",
+    "source": "curated"
+  },
+  {
+    "id": 61,
+    "task": "general",
+    "lang": "urdu",
+    "prompt": "ایک بچے کو سائنس کی طرف کیسے راغب کیا جا سکتا ہے؟ مختصر جواب دیں۔",
+    "source": "curated"
+  },
+  {
+    "id": 62,
+    "task": "general",
+    "lang": "urdu",
+    "prompt": "صحت مند غذا کے بارے میں تین مشورے دیں۔",
+    "source": "curated"
+  },
+  {
+    "id": 63,
+    "task": "general",
+    "lang": "english",
+    "prompt": "Explain the theory of evolution in simple terms.",
+    "source": "curated"
+  },
+  {
+    "id": 64,
+    "task": "general",
+    "lang": "english",
+    "prompt": "What are the benefits of learning a second language? Give three points.",
+    "source": "curated"
+  },
+  {
+    "id": 65,
+    "task": "general",
+    "lang": "english",
+    "prompt": "Write a short paragraph about the importance of time management.",
+    "source": "curated"
+  }
+]

@@ -1,0 +1,100 @@
+{
+  "all": {
+    "cpt": {
+      "correctness": 1.46,
+      "fluency": 1.72,
+      "instruction_following": 1.6,
+      "overall": 1.37
+    },
+    "base": {
+      "correctness": 1.31,
+      "fluency": 1.68,
+      "instruction_following": 1.51,
+      "overall": 1.28
+    }
+  },
+  "english": {
+    "cpt": {
+      "correctness": 1.76,
+      "fluency": 1.96,
+      "instruction_following": 1.92,
+      "overall": 1.64
+    },
+    "base": {
+      "correctness": 1.6,
+      "fluency": 1.92,
+      "instruction_following": 1.96,
+      "overall": 1.56
+    }
+  },
+  "general": {
+    "cpt": {
+      "correctness": 2.67,
+      "fluency": 2.17,
+      "instruction_following": 2.5,
+      "overall": 2.0
+    },
+    "base": {
+      "correctness": 2.17,
+      "fluency": 2.5,
+      "instruction_following": 2.67,
+      "overall": 2.17
+    }
+  },
+  "qa": {
+    "cpt": {
+      "correctness": 1.16,
+      "fluency": 1.6,
+      "instruction_following": 1.4,
+      "overall": 1.16
+    },
+    "base": {
+      "correctness": 1.2,
+      "fluency": 1.52,
+      "instruction_following": 1.4,
+      "overall": 1.16
+    }
+  },
+  "summarization": {
+    "cpt": {
+      "correctness": 1.5,
+      "fluency": 1.67,
+      "instruction_following": 1.33,
+      "overall": 1.5
+    },
+    "base": {
+      "correctness": 1.5,
+      "fluency": 2.0,
+      "instruction_following": 1.33,
+      "overall": 1.5
+    }
+  },
+  "translation": {
+    "cpt": {
+      "correctness": 1.46,
+      "fluency": 1.75,
+      "instruction_following": 1.64,
+      "overall": 1.39
+    },
+    "base": {
+      "correctness": 1.18,
+      "fluency": 1.57,
+      "instruction_following": 1.39,
+      "overall": 1.14
+    }
+  },
+  "urdu": {
+    "cpt": {
+      "correctness": 1.27,
+      "fluency": 1.57,
+      "instruction_following": 1.4,
+      "overall": 1.2
+    },
+    "base": {
+      "correctness": 1.12,
+      "fluency": 1.52,
+      "instruction_following": 1.23,
+      "overall": 1.1
+    }
+  }
+}
